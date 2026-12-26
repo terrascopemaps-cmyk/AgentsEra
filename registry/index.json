@@ -1,5 +1,5 @@
 {
-  "count": 235,
+  "count": 236,
   "categories": [
     "ai-data",
     "content-video",
@@ -2129,6 +2129,15 @@
       "default_model": "gemini/gemini-2.5-flash",
       "model_tier": "fast",
       "path": "registry/personal-lifestyle/real-estate-buyer-seller"
+    },
+    {
+      "slug": "pdf-editor",
+      "name": "PDF Editor",
+      "category": "content-video",
+      "description": "Expert PDF editing and document engineering specialist covering text & layout modification, merging, splitting, page reordering, interactive form filling, OCR extraction, redaction, watermarking, compression, and automated Python pipelines (PyMuPDF, pypdf, pdfplumber, ReportLab).",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/content-video/pdf-editor"
     }
   ]
 }

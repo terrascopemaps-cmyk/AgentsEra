@@ -1,0 +1,20 @@
+slug: pdf-editor
+name: PDF Editor
+category: content-video
+description: Expert PDF editing and document engineering specialist covering text
+  & layout modification, merging, splitting, page reordering, interactive form filling,
+  OCR extraction, redaction, watermarking, compression, and automated Python pipelines
+  (PyMuPDF, pypdf, pdfplumber, ReportLab).
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- content-video
+- pdf
+- document
+- editing
+- ocr
+- automation
+skills:
+- SKILL.md
+license: MIT
