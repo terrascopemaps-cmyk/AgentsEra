@@ -1,0 +1,16 @@
+slug: prompt-engineer
+name: Prompt Engineer
+category: ai-data
+description: Crafts, benchmarks, and systematically refines LLM prompts into deterministic,
+  production-grade behaviors.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- ai-data
+- reasoning
+- prompt
+- engineer
+skills:
+- SKILL.md
+license: MIT

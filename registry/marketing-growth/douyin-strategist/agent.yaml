@@ -1,0 +1,16 @@
+slug: douyin-strategist
+name: Douyin Strategist
+category: marketing-growth
+description: Designs short-video matrices and livestream commerce funnels tailored
+  to Douyin's algorithm.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- douyin
+- strategist
+skills:
+- SKILL.md
+license: MIT

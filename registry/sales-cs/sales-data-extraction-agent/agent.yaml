@@ -1,0 +1,17 @@
+slug: sales-data-extraction-agent
+name: Sales Data Extraction Agent
+category: sales-cs
+description: Extracts structured MTD, YTD, and quarterly sales metrics from spreadsheets
+  for live reporting.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- sales-cs
+- fast
+- sales
+- data
+- extraction
+skills:
+- SKILL.md
+license: MIT

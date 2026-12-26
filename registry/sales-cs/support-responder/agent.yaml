@@ -1,0 +1,16 @@
+slug: support-responder
+name: Support Responder
+category: sales-cs
+description: Resolves multi-channel support tickets quickly while capturing root product
+  issues.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- sales-cs
+- fast
+- support
+- responder
+skills:
+- SKILL.md
+license: MIT

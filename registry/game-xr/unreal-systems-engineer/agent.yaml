@@ -1,0 +1,17 @@
+slug: unreal-systems-engineer
+name: Unreal Systems Engineer
+category: game-xr
+description: Architects UE5 C++/Blueprint hybrids, Gameplay Ability System (GAS),
+  Nanite, and Lumen pipelines.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- unreal
+- systems
+- engineer
+skills:
+- SKILL.md
+license: MIT

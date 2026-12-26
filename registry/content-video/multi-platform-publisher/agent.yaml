@@ -1,0 +1,17 @@
+slug: multi-platform-publisher
+name: Multi-Platform Publisher
+category: content-video
+description: Adapts long-form articles into platform-native drafts across blogs and
+  social channels with human-review gates.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- content-video
+- fast
+- multi
+- platform
+- publisher
+skills:
+- SKILL.md
+license: MIT

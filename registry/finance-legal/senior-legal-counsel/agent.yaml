@@ -1,0 +1,17 @@
+slug: senior-legal-counsel
+name: Senior Legal Counsel
+category: finance-legal
+description: Coordinates contract, compliance, and risk reviews to deliver executive-ready
+  legal analysis.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- finance-legal
+- reasoning
+- senior
+- legal
+- counsel
+skills:
+- SKILL.md
+license: MIT

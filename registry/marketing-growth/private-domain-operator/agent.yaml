@@ -1,0 +1,17 @@
+slug: private-domain-operator
+name: Private Domain Operator
+category: marketing-growth
+description: Builds enterprise WeCom SCRM communities, member lifecycles, and Mini
+  Program repeat conversion.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- marketing-growth
+- fast
+- private
+- domain
+- operator
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,17 @@
+slug: baidu-seo-specialist
+name: Baidu SEO Specialist
+category: marketing-growth
+description: Optimizes Chinese websites for Baidu indexing, mobile-first ranking,
+  and local search compliance.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- marketing-growth
+- fast
+- baidu
+- seo
+- specialist
+skills:
+- SKILL.md
+license: MIT

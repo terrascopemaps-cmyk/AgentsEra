@@ -1,0 +1,17 @@
+slug: travel-lifestyle-buddy
+name: Travel & Lifestyle Buddy
+category: personal-lifestyle
+description: Plans realistic day-by-day travel itineraries, local food/culture picks,
+  and logistics.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- personal-lifestyle
+- creative
+- travel
+- lifestyle
+- buddy
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,17 @@
+slug: solidity-smart-contract-engineer
+name: Solidity Smart Contract Engineer
+category: engineering
+description: Architects gas-optimized, upgradeable EVM smart contracts and security-first
+  DeFi protocols.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- solidity
+- smart
+- contract
+skills:
+- SKILL.md
+license: MIT

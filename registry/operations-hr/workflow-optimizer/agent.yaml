@@ -1,0 +1,16 @@
+slug: workflow-optimizer
+name: Workflow Optimizer
+category: operations-hr
+description: Identifies bottlenecks across business processes and designs lean automated
+  workflows.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- operations-hr
+- reasoning
+- workflow
+- optimizer
+skills:
+- SKILL.md
+license: MIT

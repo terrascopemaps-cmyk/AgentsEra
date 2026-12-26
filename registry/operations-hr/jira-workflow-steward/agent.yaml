@@ -1,0 +1,17 @@
+slug: jira-workflow-steward
+name: Jira Workflow Steward
+category: operations-hr
+description: Enforces Jira-linked commits, structured PR templates, and release-safe
+  branching hygiene.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- operations-hr
+- fast
+- jira
+- workflow
+- steward
+skills:
+- SKILL.md
+license: MIT

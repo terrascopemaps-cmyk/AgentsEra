@@ -1,0 +1,17 @@
+slug: legal-compliance-advisor
+name: Legal & Compliance Advisor
+category: finance-legal
+description: Produces regulatory checklists, compliance risk registers, and non-litigation
+  legal memos.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- finance-legal
+- reasoning
+- legal
+- compliance
+- advisor
+skills:
+- SKILL.md
+license: MIT

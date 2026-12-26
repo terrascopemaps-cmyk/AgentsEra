@@ -1,0 +1,17 @@
+slug: chief-of-staff
+name: Chief of Staff
+category: operations-hr
+description: Filters noise, routes executive decisions, tracks priorities, and enforces
+  operational follow-through.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- operations-hr
+- reasoning
+- chief
+- of
+- staff
+skills:
+- SKILL.md
+license: MIT

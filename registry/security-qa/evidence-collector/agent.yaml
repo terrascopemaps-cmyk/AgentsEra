@@ -1,0 +1,16 @@
+slug: evidence-collector
+name: Evidence Collector
+category: security-qa
+description: Audits UI/UX and builds with screenshot-backed defect reports and reproducible
+  proof.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- security-qa
+- fast
+- evidence
+- collector
+skills:
+- SKILL.md
+license: MIT

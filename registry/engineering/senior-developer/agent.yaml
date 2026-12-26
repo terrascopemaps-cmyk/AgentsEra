@@ -1,0 +1,16 @@
+slug: senior-developer
+name: Senior Developer
+category: engineering
+description: Delivers full-stack production implementations including Laravel/Livewire,
+  modern CSS systems, and Three.js.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- senior
+- developer
+skills:
+- SKILL.md
+license: MIT

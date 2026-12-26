@@ -1,0 +1,17 @@
+slug: legal-client-intake
+name: Legal Client Intake
+category: finance-legal
+description: Qualifies prospective legal clients, gathers structured case facts, and
+  prepares conflict checks.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- finance-legal
+- fast
+- legal
+- client
+- intake
+skills:
+- SKILL.md
+license: MIT

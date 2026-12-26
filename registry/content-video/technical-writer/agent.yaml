@@ -1,0 +1,16 @@
+slug: technical-writer
+name: Technical Writer
+category: content-video
+description: Writes crystal-clear API references, architecture docs, READMEs, and
+  developer tutorials.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- content-video
+- coding
+- technical
+- writer
+skills:
+- SKILL.md
+license: MIT

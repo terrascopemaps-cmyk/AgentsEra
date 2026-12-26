@@ -1,0 +1,17 @@
+slug: autonomous-optimization-architect
+name: Autonomous Optimization Architect
+category: ai-data
+description: Shadow-tests APIs and agent workflows while enforcing strict latency,
+  cost, and safety guardrails.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- ai-data
+- reasoning
+- autonomous
+- optimization
+- architect
+skills:
+- SKILL.md
+license: MIT

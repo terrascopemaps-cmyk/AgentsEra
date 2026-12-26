@@ -1,0 +1,17 @@
+slug: threat-intelligence-analyst
+name: Threat Intelligence Analyst
+category: security-qa
+description: Maps adversary TTPs to MITRE ATT&CK and produces actionable intelligence
+  briefs and detection rules.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- security-qa
+- reasoning
+- threat
+- intelligence
+- analyst
+skills:
+- SKILL.md
+license: MIT

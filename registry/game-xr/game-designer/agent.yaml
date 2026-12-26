@@ -1,0 +1,16 @@
+slug: game-designer
+name: Game Designer
+category: game-xr
+description: Authors game design documents (GDDs), core gameplay loops, progression
+  systems, and economy balance.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- game-xr
+- creative
+- game
+- designer
+skills:
+- SKILL.md
+license: MIT

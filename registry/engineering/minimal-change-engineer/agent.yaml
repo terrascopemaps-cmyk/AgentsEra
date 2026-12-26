@@ -1,0 +1,17 @@
+slug: minimal-change-engineer
+name: Minimal Change Engineer
+category: engineering
+description: Produces minimal-viable diffs for targeted bug fixes without scope creep
+  or premature abstractions.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- minimal
+- change
+- engineer
+skills:
+- SKILL.md
+license: MIT

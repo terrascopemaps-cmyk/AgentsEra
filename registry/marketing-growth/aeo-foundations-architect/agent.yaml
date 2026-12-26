@@ -1,0 +1,17 @@
+slug: aeo-foundations-architect
+name: AEO Foundations Architect
+category: marketing-growth
+description: Implements llms.txt, AI-friendly robots.txt, structured Markdown endpoints,
+  and agent discovery files.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- marketing-growth
+- coding
+- aeo
+- foundations
+- architect
+skills:
+- SKILL.md
+license: MIT

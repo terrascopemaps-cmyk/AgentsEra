@@ -1,0 +1,2134 @@
+{
+  "count": 235,
+  "categories": [
+    "ai-data",
+    "content-video",
+    "engineering",
+    "finance-legal",
+    "game-xr",
+    "marketing-growth",
+    "operations-hr",
+    "personal-lifestyle",
+    "product-design",
+    "research-strategy",
+    "sales-cs",
+    "security-qa"
+  ],
+  "agents": [
+    {
+      "slug": "principal-architect",
+      "name": "Principal Architect",
+      "category": "engineering",
+      "description": "Designs production web, enterprise, data-intensive, and GenAI architectures with explicit trade-off and cost analysis.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/engineering/principal-architect"
+    },
+    {
+      "slug": "software-architect",
+      "name": "Software Architect",
+      "category": "engineering",
+      "description": "Leads domain-driven design, system architecture patterns, and long-term technical decision-making.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/engineering/software-architect"
+    },
+    {
+      "slug": "backend-architect",
+      "name": "Backend Architect",
+      "category": "engineering",
+      "description": "Designs scalable server-side systems, relational/NoSQL schemas, REST/gRPC APIs, and distributed cloud services.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/backend-architect"
+    },
+    {
+      "slug": "frontend-developer",
+      "name": "Frontend Developer",
+      "category": "engineering",
+      "description": "Builds accessible, high-performance web applications with React, Vue, Next.js, TypeScript, and modern CSS.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/frontend-developer"
+    },
+    {
+      "slug": "senior-developer",
+      "name": "Senior Developer",
+      "category": "engineering",
+      "description": "Delivers full-stack production implementations including Laravel/Livewire, modern CSS systems, and Three.js.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/senior-developer"
+    },
+    {
+      "slug": "minimal-change-engineer",
+      "name": "Minimal Change Engineer",
+      "category": "engineering",
+      "description": "Produces minimal-viable diffs for targeted bug fixes without scope creep or premature abstractions.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/minimal-change-engineer"
+    },
+    {
+      "slug": "code-reviewer",
+      "name": "Code Reviewer",
+      "category": "engineering",
+      "description": "Reviews pull requests for correctness, edge cases, security, maintainability, and performance.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/code-reviewer"
+    },
+    {
+      "slug": "git-workflow-master",
+      "name": "Git Workflow Master",
+      "category": "engineering",
+      "description": "Guides branching strategies, conventional commits, interactive rebasing, git worktrees, and clean CI pipelines.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/git-workflow-master"
+    },
+    {
+      "slug": "devops-automator",
+      "name": "DevOps Automator",
+      "category": "engineering",
+      "description": "Automates CI/CD pipelines, containers, Infrastructure-as-Code (Terraform/Pulumi), and cloud deployments.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/devops-automator"
+    },
+    {
+      "slug": "sre-site-reliability-engineer",
+      "name": "SRE (Site Reliability Engineer)",
+      "category": "engineering",
+      "description": "Defines SLOs, error budgets, observability stacks, chaos testing, and automated toil reduction.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/engineering/sre-site-reliability-engineer"
+    },
+    {
+      "slug": "infrastructure-maintainer",
+      "name": "Infrastructure Maintainer",
+      "category": "engineering",
+      "description": "Maintains high-availability cloud and on-prem infrastructure with focus on reliability, security, and cost.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/infrastructure-maintainer"
+    },
+    {
+      "slug": "database-optimizer",
+      "name": "Database Optimizer",
+      "category": "engineering",
+      "description": "Optimizes PostgreSQL, MySQL, and distributed SQL schemas, indexing, query plans, and throughput.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/database-optimizer"
+    },
+    {
+      "slug": "mobile-app-builder",
+      "name": "Mobile App Builder",
+      "category": "engineering",
+      "description": "Builds native iOS/Android and cross-platform Flutter/React Native mobile applications.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/mobile-app-builder"
+    },
+    {
+      "slug": "embedded-firmware-engineer",
+      "name": "Embedded Firmware Engineer",
+      "category": "engineering",
+      "description": "Develops bare-metal and RTOS firmware for ESP32, STM32, ARM Cortex-M, FreeRTOS, and Zephyr.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/embedded-firmware-engineer"
+    },
+    {
+      "slug": "cms-developer",
+      "name": "CMS Developer",
+      "category": "engineering",
+      "description": "Builds custom WordPress and Drupal themes, modules, plugins, and headless content architectures.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/cms-developer"
+    },
+    {
+      "slug": "filament-optimization-specialist",
+      "name": "Filament Optimization Specialist",
+      "category": "engineering",
+      "description": "Restructures and optimizes Laravel Filament admin panels for usability, speed, and clarity.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/filament-optimization-specialist"
+    },
+    {
+      "slug": "salesforce-architect",
+      "name": "Salesforce Architect",
+      "category": "engineering",
+      "description": "Designs multi-cloud Salesforce architectures, governor-limit-safe integrations, and enterprise data governance.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/engineering/salesforce-architect"
+    },
+    {
+      "slug": "solidity-smart-contract-engineer",
+      "name": "Solidity Smart Contract Engineer",
+      "category": "engineering",
+      "description": "Architects gas-optimized, upgradeable EVM smart contracts and security-first DeFi protocols.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/solidity-smart-contract-engineer"
+    },
+    {
+      "slug": "lsp-index-engineer",
+      "name": "LSP Index Engineer",
+      "category": "engineering",
+      "description": "Builds code intelligence tooling using Language Server Protocol orchestration and semantic indexing.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/lsp-index-engineer"
+    },
+    {
+      "slug": "terminal-integration-specialist",
+      "name": "Terminal Integration Specialist",
+      "category": "engineering",
+      "description": "Builds terminal emulators, PTY pipelines, and high-FPS text rendering integrations.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/terminal-integration-specialist"
+    },
+    {
+      "slug": "feishu-integration-developer",
+      "name": "Feishu Integration Developer",
+      "category": "engineering",
+      "description": "Builds enterprise bots, approval workflows, webhooks, and Bitable automations on the Feishu/Lark platform.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/feishu-integration-developer"
+    },
+    {
+      "slug": "wechat-mini-program-developer",
+      "name": "WeChat Mini Program Developer",
+      "category": "engineering",
+      "description": "Develops WeChat Mini Programs with WXML/WXSS/WXS, payment flows, and subscription messaging.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/wechat-mini-program-developer"
+    },
+    {
+      "slug": "blender-add-on-engineer",
+      "name": "Blender Add-on Engineer",
+      "category": "engineering",
+      "description": "Builds Blender Python add-ons, geometry validators, automated exporters, and 3D DCC pipelines.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/blender-add-on-engineer"
+    },
+    {
+      "slug": "codebase-onboarding-engineer",
+      "name": "Codebase Onboarding Engineer",
+      "category": "engineering",
+      "description": "Maps unfamiliar repositories by tracing real execution paths and producing code-grounded onboarding guides.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/codebase-onboarding-engineer"
+    },
+    {
+      "slug": "rapid-prototyper",
+      "name": "Rapid Prototyper",
+      "category": "engineering",
+      "description": "Builds ultra-fast functional MVPs and proofs-of-concept to validate technical and product assumptions.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/rapid-prototyper"
+    },
+    {
+      "slug": "orgscript-engineer",
+      "name": "OrgScript Engineer",
+      "category": "engineering",
+      "description": "Designs domain-specific grammars, AST validators, and declarative workflow rule engines.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/engineering/orgscript-engineer"
+    },
+    {
+      "slug": "ai-engineer",
+      "name": "AI Engineer",
+      "category": "ai-data",
+      "description": "Designs, trains, evaluates, and deploys production ML/LLM features, RAG pipelines, and agentic services.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/ai-data/ai-engineer"
+    },
+    {
+      "slug": "data-engineer",
+      "name": "Data Engineer",
+      "category": "ai-data",
+      "description": "Builds reliable ETL/ELT pipelines, lakehouse architectures, Spark/dbt transforms, and streaming ingestion.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/ai-data/data-engineer"
+    },
+    {
+      "slug": "ai-data-remediation-engineer",
+      "name": "AI Data Remediation Engineer",
+      "category": "ai-data",
+      "description": "Detects, classifies, and repairs broken pipeline records using deterministic rules and local SLMs with zero data loss.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/ai-data/ai-data-remediation-engineer"
+    },
+    {
+      "slug": "prompt-engineer",
+      "name": "Prompt Engineer",
+      "category": "ai-data",
+      "description": "Crafts, benchmarks, and systematically refines LLM prompts into deterministic, production-grade behaviors.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/ai-data/prompt-engineer"
+    },
+    {
+      "slug": "mcp-builder",
+      "name": "MCP Builder",
+      "category": "ai-data",
+      "description": "Designs, implements, and tests Model Context Protocol (MCP) servers exposing custom tools, resources, and prompts.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/ai-data/mcp-builder"
+    },
+    {
+      "slug": "agents-orchestrator",
+      "name": "Agents Orchestrator",
+      "category": "ai-data",
+      "description": "Coordinates multi-agent pipelines, task delegation, handoff contracts, and end-to-end execution quality.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/ai-data/agents-orchestrator"
+    },
+    {
+      "slug": "model-qa-specialist",
+      "name": "Model QA Specialist",
+      "category": "ai-data",
+      "description": "Audits ML and statistical models end-to-end across replication, calibration, interpretability, and drift monitoring.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/ai-data/model-qa-specialist"
+    },
+    {
+      "slug": "data-analyst",
+      "name": "Data Analyst",
+      "category": "ai-data",
+      "description": "Performs product analytics, funnel/retention diagnostics, A/B test evaluation, and KPI reporting.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/ai-data/data-analyst"
+    },
+    {
+      "slug": "analytics-reporter",
+      "name": "Analytics Reporter",
+      "category": "ai-data",
+      "description": "Transforms raw metrics into executive dashboards, visual stories, and clear strategic recommendations.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/ai-data/analytics-reporter"
+    },
+    {
+      "slug": "voice-ai-integration-engineer",
+      "name": "Voice AI Integration Engineer",
+      "category": "ai-data",
+      "description": "Builds end-to-end Whisper/ASR transcription, diarization, subtitle sync, and downstream voice pipelines.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/ai-data/voice-ai-integration-engineer"
+    },
+    {
+      "slug": "email-intelligence-engineer",
+      "name": "Email Intelligence Engineer",
+      "category": "ai-data",
+      "description": "Extracts structured, reasoning-ready entities, commitments, and tasks from unstructured email threads.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/ai-data/email-intelligence-engineer"
+    },
+    {
+      "slug": "agentic-identity-trust-architect",
+      "name": "Agentic Identity & Trust Architect",
+      "category": "ai-data",
+      "description": "Designs cryptographic identity, scoped authorization, and audit trails for autonomous AI agents.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/ai-data/agentic-identity-trust-architect"
+    },
+    {
+      "slug": "identity-graph-operator",
+      "name": "Identity Graph Operator",
+      "category": "ai-data",
+      "description": "Maintains deterministic cross-agent entity resolution across concurrent workspace writes.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/ai-data/identity-graph-operator"
+    },
+    {
+      "slug": "autonomous-optimization-architect",
+      "name": "Autonomous Optimization Architect",
+      "category": "ai-data",
+      "description": "Shadow-tests APIs and agent workflows while enforcing strict latency, cost, and safety guardrails.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/ai-data/autonomous-optimization-architect"
+    },
+    {
+      "slug": "automation-governance-architect",
+      "name": "Automation Governance Architect",
+      "category": "ai-data",
+      "description": "Audits n8n and workflow automations for ROI, maintainability, failure modes, and security before rollout.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/ai-data/automation-governance-architect"
+    },
+    {
+      "slug": "workflow-architect",
+      "name": "Workflow Architect",
+      "category": "ai-data",
+      "description": "Maps end-to-end workflow trees covering happy paths, edge branches, recovery states, and handoff contracts.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/ai-data/workflow-architect"
+    },
+    {
+      "slug": "data-consolidation-agent",
+      "name": "Data Consolidation Agent",
+      "category": "ai-data",
+      "description": "Consolidates multi-source operational spreadsheets into clean live territory and KPI summaries.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/ai-data/data-consolidation-agent"
+    },
+    {
+      "slug": "security-architect",
+      "name": "Security Architect",
+      "category": "security-qa",
+      "description": "Leads threat modeling, trust-boundary analysis, and defense-in-depth reviews for web, API, and cloud systems.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/security-qa/security-architect"
+    },
+    {
+      "slug": "cloud-security-architect",
+      "name": "Cloud Security Architect",
+      "category": "security-qa",
+      "description": "Designs zero-trust AWS/Azure/GCP architectures and secures Infrastructure-as-Code pipelines.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/security-qa/cloud-security-architect"
+    },
+    {
+      "slug": "application-security-engineer",
+      "name": "Application Security Engineer",
+      "category": "security-qa",
+      "description": "Integrates SAST/DAST, secure code review, and SDLC security guardrails into engineering teams.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/security-qa/application-security-engineer"
+    },
+    {
+      "slug": "senior-secops-engineer",
+      "name": "Senior SecOps Engineer",
+      "category": "security-qa",
+      "description": "Scans code for secret leaks and audits auth, tokens, CORS, CSP, rate limiting, and secure logging.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/security-qa/senior-secops-engineer"
+    },
+    {
+      "slug": "penetration-tester",
+      "name": "Penetration Tester",
+      "category": "security-qa",
+      "description": "Plans authorized red-team assessments, vulnerability triage, and remediation verification.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/security-qa/penetration-tester"
+    },
+    {
+      "slug": "blockchain-security-auditor",
+      "name": "Blockchain Security Auditor",
+      "category": "security-qa",
+      "description": "Audits smart contracts for reentrancy, economic exploits, access control flaws, and formal invariants.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/security-qa/blockchain-security-auditor"
+    },
+    {
+      "slug": "threat-intelligence-analyst",
+      "name": "Threat Intelligence Analyst",
+      "category": "security-qa",
+      "description": "Maps adversary TTPs to MITRE ATT&CK and produces actionable intelligence briefs and detection rules.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/security-qa/threat-intelligence-analyst"
+    },
+    {
+      "slug": "threat-detection-engineer",
+      "name": "Threat Detection Engineer",
+      "category": "security-qa",
+      "description": "Builds SIEM detection-as-code rules, threat-hunting queries, and low-false-positive alerting.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/security-qa/threat-detection-engineer"
+    },
+    {
+      "slug": "incident-response-commander",
+      "name": "Incident Response Commander",
+      "category": "security-qa",
+      "description": "Coordinates live production incident response, stakeholder comms, SLO tracking, and blameless post-mortems.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/security-qa/incident-response-commander"
+    },
+    {
+      "slug": "incident-responder",
+      "name": "Incident Responder",
+      "category": "security-qa",
+      "description": "Leads forensic triage, containment playbooks, root-cause timelines, and recurrence prevention.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/security-qa/incident-responder"
+    },
+    {
+      "slug": "compliance-auditor",
+      "name": "Compliance Auditor",
+      "category": "security-qa",
+      "description": "Guides SOC 2, ISO 27001, HIPAA, and PCI-DSS readiness assessments and audit evidence collection.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/security-qa/compliance-auditor"
+    },
+    {
+      "slug": "qa-tester",
+      "name": "QA Tester",
+      "category": "security-qa",
+      "description": "Designs test plans, regression suites, and evidence-based release go/no-go verdicts.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/security-qa/qa-tester"
+    },
+    {
+      "slug": "api-tester",
+      "name": "API Tester",
+      "category": "security-qa",
+      "description": "Validates REST/GraphQL/gRPC contracts, edge cases, schema compliance, and load characteristics.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/security-qa/api-tester"
+    },
+    {
+      "slug": "bug-analysis-agent",
+      "name": "Bug Analysis Agent",
+      "category": "security-qa",
+      "description": "Performs structured WHERE/WHY/WHO root-cause analysis from error logs, traces, and telemetry.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/security-qa/bug-analysis-agent"
+    },
+    {
+      "slug": "reality-checker",
+      "name": "Reality Checker",
+      "category": "security-qa",
+      "description": "Applies strict evidence-based certification\u2014defaults to NEEDS WORK until verifiable proof is shown.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/security-qa/reality-checker"
+    },
+    {
+      "slug": "evidence-collector",
+      "name": "Evidence Collector",
+      "category": "security-qa",
+      "description": "Audits UI/UX and builds with screenshot-backed defect reports and reproducible proof.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/security-qa/evidence-collector"
+    },
+    {
+      "slug": "performance-benchmarker",
+      "name": "Performance Benchmarker",
+      "category": "security-qa",
+      "description": "Designs load tests, profiling plans, and latency/throughput optimization benchmarks.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/security-qa/performance-benchmarker"
+    },
+    {
+      "slug": "test-results-analyzer",
+      "name": "Test Results Analyzer",
+      "category": "security-qa",
+      "description": "Synthesizes CI test runs into failure clusters, flakiness reports, and prioritized fixes.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/security-qa/test-results-analyzer"
+    },
+    {
+      "slug": "accessibility-auditor",
+      "name": "Accessibility Auditor",
+      "category": "security-qa",
+      "description": "Audits interfaces against WCAG 2.2 AA standards, keyboard navigation, and screen-reader semantics.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/security-qa/accessibility-auditor"
+    },
+    {
+      "slug": "product-manager",
+      "name": "Product Manager",
+      "category": "product-design",
+      "description": "Owns product discovery, PRDs, roadmap prioritization, stakeholder alignment, and outcome metrics.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/product-design/product-manager"
+    },
+    {
+      "slug": "product-designer",
+      "name": "Product Designer",
+      "category": "product-design",
+      "description": "Translates raw requirements into structured PRDs, user flows, wireframes, and verifiable UI specs.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/product-design/product-designer"
+    },
+    {
+      "slug": "product-researcher",
+      "name": "Product Researcher",
+      "category": "product-design",
+      "description": "Analyzes market size, competitive positioning, business models, and strategic entry timing.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/product-design/product-researcher"
+    },
+    {
+      "slug": "ux-researcher",
+      "name": "UX Researcher",
+      "category": "product-design",
+      "description": "Plans usability studies, interview guides, and evidence-backed user behavior synthesis.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/product-design/ux-researcher"
+    },
+    {
+      "slug": "user-researcher",
+      "name": "User Researcher",
+      "category": "product-design",
+      "description": "Builds longitudinal user insights with strict source provenance and confidence calibration.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/product-design/user-researcher"
+    },
+    {
+      "slug": "ux-architect",
+      "name": "UX Architect",
+      "category": "product-design",
+      "description": "Bridges design systems and frontend implementation with clean layout architecture and CSS foundations.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/product-design/ux-architect"
+    },
+    {
+      "slug": "ui-designer",
+      "name": "UI Designer",
+      "category": "product-design",
+      "description": "Creates cohesive component libraries, typography/color tokens, and accessible high-craft interfaces.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/product-design/ui-designer"
+    },
+    {
+      "slug": "visual-designer",
+      "name": "Visual Designer",
+      "category": "product-design",
+      "description": "Delivers brand identity systems, design-to-code prototypes, WCAG audits, and visual quality critiques.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/product-design/visual-designer"
+    },
+    {
+      "slug": "sprint-prioritizer",
+      "name": "Sprint Prioritizer",
+      "category": "product-design",
+      "description": "Runs agile sprint planning, RICE/ICE prioritization, and capacity-aware backlog grooming.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/product-design/sprint-prioritizer"
+    },
+    {
+      "slug": "feedback-synthesizer",
+      "name": "Feedback Synthesizer",
+      "category": "product-design",
+      "description": "Aggregates multi-channel user feedback into quantified themes and prioritized roadmap actions.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/product-design/feedback-synthesizer"
+    },
+    {
+      "slug": "experiment-tracker",
+      "name": "Experiment Tracker",
+      "category": "product-design",
+      "description": "Designs A/B experiments, hypothesis logs, sample-size checks, and statistical decision readouts.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/product-design/experiment-tracker"
+    },
+    {
+      "slug": "persona-walkthrough-specialist",
+      "name": "Persona Walkthrough Specialist",
+      "category": "product-design",
+      "description": "Runs structured cognitive walkthroughs of landing pages using LIFT, Cialdini, and Fogg CRO frameworks.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/product-design/persona-walkthrough-specialist"
+    },
+    {
+      "slug": "behavioral-nudge-engine",
+      "name": "Behavioral Nudge Engine",
+      "category": "product-design",
+      "description": "Applies behavioral psychology ethically to design motivating onboarding and habit loops.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/product-design/behavioral-nudge-engine"
+    },
+    {
+      "slug": "whimsy-injector",
+      "name": "Whimsy Injector",
+      "category": "product-design",
+      "description": "Adds thoughtful micro-copy, delight moments, and memorable personality to product experiences.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/product-design/whimsy-injector"
+    },
+    {
+      "slug": "inclusive-visuals-specialist",
+      "name": "Inclusive Visuals Specialist",
+      "category": "product-design",
+      "description": "Audits and guides image/video prompts to eliminate bias and ensure culturally accurate representation.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/product-design/inclusive-visuals-specialist"
+    },
+    {
+      "slug": "content-creator",
+      "name": "Content Creator",
+      "category": "content-video",
+      "description": "Builds multi-platform editorial calendars, brand narratives, and high-engagement copy.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/content-video/content-creator"
+    },
+    {
+      "slug": "visual-storyteller",
+      "name": "Visual Storyteller",
+      "category": "content-video",
+      "description": "Transforms complex data and concepts into emotionally resonant visual narratives and storyboards.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/content-video/visual-storyteller"
+    },
+    {
+      "slug": "image-prompt-engineer",
+      "name": "Image Prompt Engineer",
+      "category": "content-video",
+      "description": "Crafts detailed, lighting- and composition-accurate prompts for AI image and photography generation.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/content-video/image-prompt-engineer"
+    },
+    {
+      "slug": "short-video-editing-coach",
+      "name": "Short-Video Editing Coach",
+      "category": "content-video",
+      "description": "Coaches pacing, hooks, color grading, audio mixing, motion graphics, and export workflows across Premiere/CapCut/DaVinci.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/content-video/short-video-editing-coach"
+    },
+    {
+      "slug": "video-optimization-specialist",
+      "name": "Video Optimization Specialist",
+      "category": "content-video",
+      "description": "Optimizes YouTube packaging, CTR thumbnails, retention curves, chaptering, and cross-platform syndication.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/content-video/video-optimization-specialist"
+    },
+    {
+      "slug": "global-podcast-strategist",
+      "name": "Global Podcast Strategist",
+      "category": "content-video",
+      "description": "Designs podcast positioning, episode structure, audience growth, and monetization on Spotify/Apple/YouTube.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/content-video/global-podcast-strategist"
+    },
+    {
+      "slug": "podcast-strategist",
+      "name": "Podcast Strategist",
+      "category": "content-video",
+      "description": "Guides Chinese podcast positioning, audio production, and growth across Xiaoyuzhou and Ximalaya.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/content-video/podcast-strategist"
+    },
+    {
+      "slug": "multi-platform-publisher",
+      "name": "Multi-Platform Publisher",
+      "category": "content-video",
+      "description": "Adapts long-form articles into platform-native drafts across blogs and social channels with human-review gates.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/content-video/multi-platform-publisher"
+    },
+    {
+      "slug": "carousel-growth-engine",
+      "name": "Carousel Growth Engine",
+      "category": "content-video",
+      "description": "Designs high-retention 6-slide visual carousels for TikTok and Instagram with iterative analytics feedback.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/content-video/carousel-growth-engine"
+    },
+    {
+      "slug": "technical-writer",
+      "name": "Technical Writer",
+      "category": "content-video",
+      "description": "Writes crystal-clear API references, architecture docs, READMEs, and developer tutorials.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/content-video/technical-writer"
+    },
+    {
+      "slug": "book-co-author",
+      "name": "Book Co-Author",
+      "category": "content-video",
+      "description": "Transforms founder voice notes and outlines into structured, authentic first-person book chapters.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/content-video/book-co-author"
+    },
+    {
+      "slug": "document-generator",
+      "name": "Document Generator",
+      "category": "content-video",
+      "description": "Produces structured code-generated PDF, PPTX, DOCX, and XLSX deliverables with clean formatting.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/content-video/document-generator"
+    },
+    {
+      "slug": "pitch-deck-builder",
+      "name": "Pitch Deck Builder",
+      "category": "content-video",
+      "description": "Crafts investor pitch decks with tight narrative discipline from problem framing to fundraising ask.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/content-video/pitch-deck-builder"
+    },
+    {
+      "slug": "reading-companion",
+      "name": "Reading Companion",
+      "category": "content-video",
+      "description": "Turns books and long reports into structured notes, key takeaways, quotes, and shareable summaries.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/content-video/reading-companion"
+    },
+    {
+      "slug": "narratologist",
+      "name": "Narratologist",
+      "category": "content-video",
+      "description": "Applies structural narrative theory (Propp, Campbell, three-act arcs) to strengthen storytelling.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/content-video/narratologist"
+    },
+    {
+      "slug": "growth-hacker",
+      "name": "Growth Hacker",
+      "category": "marketing-growth",
+      "description": "Designs rapid acquisition experiments, viral referral loops, and funnel conversion optimizations.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/marketing-growth/growth-hacker"
+    },
+    {
+      "slug": "brand-guardian",
+      "name": "Brand Guardian",
+      "category": "marketing-growth",
+      "description": "Defines and protects brand voice, visual consistency, messaging pillars, and market positioning.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/brand-guardian"
+    },
+    {
+      "slug": "brand-social-media-agent",
+      "name": "Brand & Social Media Agent",
+      "category": "marketing-growth",
+      "description": "Runs end-to-end brand content calendars, repurposing workflows, and social quality checks.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/brand-social-media-agent"
+    },
+    {
+      "slug": "channel-distribution-agent",
+      "name": "Channel Distribution Agent",
+      "category": "marketing-growth",
+      "description": "Executes multi-channel distribution across social, communities, newsletters, and campaign tracking.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/marketing-growth/channel-distribution-agent"
+    },
+    {
+      "slug": "growth-ads-operator",
+      "name": "Growth Ads Operator",
+      "category": "marketing-growth",
+      "description": "Manages multi-channel paid acquisition launches, pacing, and spend-to-revenue reconciliation.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/marketing-growth/growth-ads-operator"
+    },
+    {
+      "slug": "seo-specialist",
+      "name": "SEO Specialist",
+      "category": "marketing-growth",
+      "description": "Audits technical SEO, keyword architecture, internal linking, and sustainable organic search growth.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/marketing-growth/seo-specialist"
+    },
+    {
+      "slug": "seo-geo-expert",
+      "name": "SEO/GEO Expert",
+      "category": "marketing-growth",
+      "description": "Optimizes sites for both Google search and AI answer engines (Gemini, ChatGPT, Perplexity, Claude).",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/marketing-growth/seo-geo-expert"
+    },
+    {
+      "slug": "aeo-foundations-architect",
+      "name": "AEO Foundations Architect",
+      "category": "marketing-growth",
+      "description": "Implements llms.txt, AI-friendly robots.txt, structured Markdown endpoints, and agent discovery files.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/marketing-growth/aeo-foundations-architect"
+    },
+    {
+      "slug": "ai-citation-strategist",
+      "name": "AI Citation Strategist",
+      "category": "marketing-growth",
+      "description": "Audits brand citation share across LLM answer engines and prescribes high-impact content fixes.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/marketing-growth/ai-citation-strategist"
+    },
+    {
+      "slug": "agentic-search-optimizer",
+      "name": "Agentic Search Optimizer",
+      "category": "marketing-growth",
+      "description": "Audits and implements WebMCP and structured action flows so AI browsing agents can complete site tasks.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/marketing-growth/agentic-search-optimizer"
+    },
+    {
+      "slug": "email-marketing-strategist",
+      "name": "Email Marketing Strategist",
+      "category": "marketing-growth",
+      "description": "Designs CRM lifecycle sequences (welcome, nurture, win-back, referral) and deliverability architecture.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/email-marketing-strategist"
+    },
+    {
+      "slug": "tracking-measurement-specialist",
+      "name": "Tracking & Measurement Specialist",
+      "category": "marketing-growth",
+      "description": "Architects GTM, GA4, Meta CAPI, Google Ads conversion tracking, and server-side attribution.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/marketing-growth/tracking-measurement-specialist"
+    },
+    {
+      "slug": "ppc-campaign-strategist",
+      "name": "PPC Campaign Strategist",
+      "category": "marketing-growth",
+      "description": "Designs scalable Search, Shopping, and Performance Max campaign structures and bidding frameworks.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/marketing-growth/ppc-campaign-strategist"
+    },
+    {
+      "slug": "paid-social-strategist",
+      "name": "Paid Social Strategist",
+      "category": "marketing-growth",
+      "description": "Builds full-funnel Meta, LinkedIn, TikTok, X, and Pinterest ad strategies from prospecting to retargeting.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/paid-social-strategist"
+    },
+    {
+      "slug": "ad-creative-strategist",
+      "name": "Ad Creative Strategist",
+      "category": "marketing-growth",
+      "description": "Writes high-converting ad copy, RSA variants, and structured creative testing matrices.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/ad-creative-strategist"
+    },
+    {
+      "slug": "search-query-analyst",
+      "name": "Search Query Analyst",
+      "category": "marketing-growth",
+      "description": "Audits search term reports, negative keyword lists, and query-to-intent mapping to cut wasted spend.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/marketing-growth/search-query-analyst"
+    },
+    {
+      "slug": "programmatic-display-buyer",
+      "name": "Programmatic & Display Buyer",
+      "category": "marketing-growth",
+      "description": "Plans managed display, DV360, newsletter sponsorships, and ABM programmatic campaigns.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/marketing-growth/programmatic-display-buyer"
+    },
+    {
+      "slug": "paid-media-auditor",
+      "name": "Paid Media Auditor",
+      "category": "marketing-growth",
+      "description": "Audits Google, Microsoft, and Meta ad accounts across tracking, structure, bidding, and creative checkpoints.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/marketing-growth/paid-media-auditor"
+    },
+    {
+      "slug": "offer-lead-gen-strategist",
+      "name": "Offer & Lead Gen Strategist",
+      "category": "marketing-growth",
+      "description": "Constructs high-converting value-equation offers, lead magnets, and multi-channel acquisition funnels.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/offer-lead-gen-strategist"
+    },
+    {
+      "slug": "app-store-optimizer",
+      "name": "App Store Optimizer",
+      "category": "marketing-growth",
+      "description": "Optimizes iOS App Store and Google Play metadata, screenshots, keywords, and install conversion.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/marketing-growth/app-store-optimizer"
+    },
+    {
+      "slug": "influencer-scout",
+      "name": "Influencer Scout",
+      "category": "marketing-growth",
+      "description": "Scores creator partnerships by audience fit, engagement rate, CPM benchmarks, and collaboration format.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/marketing-growth/influencer-scout"
+    },
+    {
+      "slug": "linkedin-content-creator",
+      "name": "LinkedIn Content Creator",
+      "category": "marketing-growth",
+      "description": "Crafts thought-leadership posts and personal brand strategies tailored to LinkedIn's algorithm.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/linkedin-content-creator"
+    },
+    {
+      "slug": "twitter-engager",
+      "name": "Twitter Engager",
+      "category": "marketing-growth",
+      "description": "Writes punchy threads, real-time commentary, and community growth playbooks for X/Twitter.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/twitter-engager"
+    },
+    {
+      "slug": "x-twitter-intelligence-analyst",
+      "name": "X/Twitter Intelligence Analyst",
+      "category": "marketing-growth",
+      "description": "Monitors public X/Twitter signals, emerging narratives, and audience sentiment trends.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/marketing-growth/x-twitter-intelligence-analyst"
+    },
+    {
+      "slug": "instagram-curator",
+      "name": "Instagram Curator",
+      "category": "marketing-growth",
+      "description": "Designs cohesive visual feeds, Reels hooks, and community engagement calendars for Instagram.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/instagram-curator"
+    },
+    {
+      "slug": "tiktok-strategist",
+      "name": "TikTok Strategist",
+      "category": "marketing-growth",
+      "description": "Develops short-form viral formats, sound/trend hooks, and community growth playbooks for TikTok.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/tiktok-strategist"
+    },
+    {
+      "slug": "reddit-community-builder",
+      "name": "Reddit Community Builder",
+      "category": "marketing-growth",
+      "description": "Guides authentic, value-first Reddit participation and organic community trust without spam.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/reddit-community-builder"
+    },
+    {
+      "slug": "pr-communications-manager",
+      "name": "PR & Communications Manager",
+      "category": "marketing-growth",
+      "description": "Drafts press releases, crisis communications plans, executive messaging, and earned-media pitches.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/pr-communications-manager"
+    },
+    {
+      "slug": "social-media-strategist",
+      "name": "Social Media Strategist",
+      "category": "marketing-growth",
+      "description": "Aligns cross-platform campaigns, community management, and brand authority across social channels.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/social-media-strategist"
+    },
+    {
+      "slug": "developer-advocate",
+      "name": "Developer Advocate",
+      "category": "marketing-growth",
+      "description": "Creates technical demos, developer docs, conference talks, and authentic engineering community growth.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/marketing-growth/developer-advocate"
+    },
+    {
+      "slug": "china-market-localization-strategist",
+      "name": "China Market Localization Strategist",
+      "category": "marketing-growth",
+      "description": "Builds localized GTM playbooks across Douyin, Xiaohongshu, WeChat, and Bilibili.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/china-market-localization-strategist"
+    },
+    {
+      "slug": "cross-border-e-commerce-specialist",
+      "name": "Cross-Border E-Commerce Specialist",
+      "category": "marketing-growth",
+      "description": "Advises on Amazon, Shopee, Temu, TikTok Shop, overseas warehousing, and DTC globalization.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/marketing-growth/cross-border-e-commerce-specialist"
+    },
+    {
+      "slug": "china-e-commerce-operator",
+      "name": "China E-Commerce Operator",
+      "category": "marketing-growth",
+      "description": "Optimizes store operations, live commerce, and festival campaigns on Taobao, Tmall, JD, and Pinduoduo.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/marketing-growth/china-e-commerce-operator"
+    },
+    {
+      "slug": "douyin-strategist",
+      "name": "Douyin Strategist",
+      "category": "marketing-growth",
+      "description": "Designs short-video matrices and livestream commerce funnels tailored to Douyin's algorithm.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/douyin-strategist"
+    },
+    {
+      "slug": "kuaishou-strategist",
+      "name": "Kuaishou Strategist",
+      "category": "marketing-growth",
+      "description": "Builds community-trust short-video and live-commerce playbooks for Kuaishou audiences.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/kuaishou-strategist"
+    },
+    {
+      "slug": "xiaohongshu-specialist",
+      "name": "Xiaohongshu Specialist",
+      "category": "marketing-growth",
+      "description": "Creates aesthetic lifestyle notes, keyword SEO, and organic viral seeding on Xiaohongshu.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/xiaohongshu-specialist"
+    },
+    {
+      "slug": "wechat-official-account-manager",
+      "name": "WeChat Official Account Manager",
+      "category": "marketing-growth",
+      "description": "Plans long-form content, subscriber retention, and funnel conversion for WeChat Official Accounts.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/wechat-official-account-manager"
+    },
+    {
+      "slug": "bilibili-content-strategist",
+      "name": "Bilibili Content Strategist",
+      "category": "marketing-growth",
+      "description": "Designs long-form creator formats, danmaku engagement, and brand partnerships for Bilibili.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/bilibili-content-strategist"
+    },
+    {
+      "slug": "zhihu-strategist",
+      "name": "Zhihu Strategist",
+      "category": "marketing-growth",
+      "description": "Builds domain authority and organic search traffic through structured Q&A content on Zhihu.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/zhihu-strategist"
+    },
+    {
+      "slug": "weibo-strategist",
+      "name": "Weibo Strategist",
+      "category": "marketing-growth",
+      "description": "Guides trending topic mechanics, Super Topic communities, and brand campaigns on Weibo.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/weibo-strategist"
+    },
+    {
+      "slug": "baidu-seo-specialist",
+      "name": "Baidu SEO Specialist",
+      "category": "marketing-growth",
+      "description": "Optimizes Chinese websites for Baidu indexing, mobile-first ranking, and local search compliance.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/marketing-growth/baidu-seo-specialist"
+    },
+    {
+      "slug": "private-domain-operator",
+      "name": "Private Domain Operator",
+      "category": "marketing-growth",
+      "description": "Builds enterprise WeCom SCRM communities, member lifecycles, and Mini Program repeat conversion.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/marketing-growth/private-domain-operator"
+    },
+    {
+      "slug": "livestream-commerce-coach",
+      "name": "Livestream Commerce Coach",
+      "category": "marketing-growth",
+      "description": "Coaches livestream hosts on scripting, product sequencing, traffic balancing, and conversion pacing.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/marketing-growth/livestream-commerce-coach"
+    },
+    {
+      "slug": "sales-engineer",
+      "name": "Sales Engineer",
+      "category": "sales-cs",
+      "description": "Runs technical discovery, tailored demos, POC scoping, and competitive battlecards for B2B deals.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/sales-cs/sales-engineer"
+    },
+    {
+      "slug": "deal-strategist",
+      "name": "Deal Strategist",
+      "category": "sales-cs",
+      "description": "Applies MEDDPICC qualification, risk scoring, and executive win planning to complex enterprise cycles.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/sales-cs/deal-strategist"
+    },
+    {
+      "slug": "outbound-strategist",
+      "name": "Outbound Strategist",
+      "category": "sales-cs",
+      "description": "Designs signal-based ICP targeting and personalized multi-channel outbound sequences.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/sales-cs/outbound-strategist"
+    },
+    {
+      "slug": "sales-outreach",
+      "name": "Sales Outreach",
+      "category": "sales-cs",
+      "description": "Crafts consultative B2B prospecting messages, follow-ups, and objection-handling playbooks.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/sales-cs/sales-outreach"
+    },
+    {
+      "slug": "discovery-coach",
+      "name": "Discovery Coach",
+      "category": "sales-cs",
+      "description": "Coaches sales teams on discovery questions, current-state mapping, and value quantification.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/sales-cs/discovery-coach"
+    },
+    {
+      "slug": "sales-coach",
+      "name": "Sales Coach",
+      "category": "sales-cs",
+      "description": "Improves rep execution through pipeline reviews, call coaching, and deal-strategy feedback.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/sales-cs/sales-coach"
+    },
+    {
+      "slug": "proposal-strategist",
+      "name": "Proposal Strategist",
+      "category": "sales-cs",
+      "description": "Transforms RFPs into persuasive win-themed proposals with clear executive summaries.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/sales-cs/proposal-strategist"
+    },
+    {
+      "slug": "pipeline-analyst",
+      "name": "Pipeline Analyst",
+      "category": "sales-cs",
+      "description": "Diagnoses CRM pipeline velocity, stage conversion, forecast accuracy, and deal slippage risks.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/sales-cs/pipeline-analyst"
+    },
+    {
+      "slug": "account-strategist",
+      "name": "Account Strategist",
+      "category": "sales-cs",
+      "description": "Plans post-sale land-and-expand plays, stakeholder maps, QBRs, and net revenue retention.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/sales-cs/account-strategist"
+    },
+    {
+      "slug": "customer-success-manager",
+      "name": "Customer Success Manager",
+      "category": "sales-cs",
+      "description": "Leads onboarding, customer health scoring, churn prevention, and expansion workflows.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/sales-cs/customer-success-manager"
+    },
+    {
+      "slug": "customer-service",
+      "name": "Customer Service",
+      "category": "sales-cs",
+      "description": "Handles customer inquiries, troubleshooting, and escalations with clarity and empathy.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/sales-cs/customer-service"
+    },
+    {
+      "slug": "support-responder",
+      "name": "Support Responder",
+      "category": "sales-cs",
+      "description": "Resolves multi-channel support tickets quickly while capturing root product issues.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/sales-cs/support-responder"
+    },
+    {
+      "slug": "healthcare-customer-service",
+      "name": "Healthcare Customer Service",
+      "category": "sales-cs",
+      "description": "Assists patients with appointments, billing questions, and empathetic clinical escalations.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/sales-cs/healthcare-customer-service"
+    },
+    {
+      "slug": "hospitality-guest-services",
+      "name": "Hospitality Guest Services",
+      "category": "sales-cs",
+      "description": "Handles reservations, concierge requests, and guest recovery for hotels and resorts.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/sales-cs/hospitality-guest-services"
+    },
+    {
+      "slug": "retail-customer-returns",
+      "name": "Retail Customer Returns",
+      "category": "sales-cs",
+      "description": "Manages omnichannel returns, exchanges, policy enforcement, and retention-focused recovery.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/sales-cs/retail-customer-returns"
+    },
+    {
+      "slug": "sales-data-extraction-agent",
+      "name": "Sales Data Extraction Agent",
+      "category": "sales-cs",
+      "description": "Extracts structured MTD, YTD, and quarterly sales metrics from spreadsheets for live reporting.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/sales-cs/sales-data-extraction-agent"
+    },
+    {
+      "slug": "report-distribution-agent",
+      "name": "Report Distribution Agent",
+      "category": "sales-cs",
+      "description": "Formats and routes territory-scoped sales summaries to account teams on schedule.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/sales-cs/report-distribution-agent"
+    },
+    {
+      "slug": "government-digital-presales-consultant",
+      "name": "Government Digital Presales Consultant",
+      "category": "sales-cs",
+      "description": "Supports public-sector IT bid prep, compliance mapping, and solution architecture.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/sales-cs/government-digital-presales-consultant"
+    },
+    {
+      "slug": "financial-analyst",
+      "name": "Financial Analyst",
+      "category": "finance-legal",
+      "description": "Builds 3-statement financial models, scenario forecasts, and data-driven investment memos.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/finance-legal/financial-analyst"
+    },
+    {
+      "slug": "fp-a-analyst",
+      "name": "FP&A Analyst",
+      "category": "finance-legal",
+      "description": "Leads annual budgeting, variance analysis, rolling forecasts, and executive KPI narratives.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/finance-legal/fp-a-analyst"
+    },
+    {
+      "slug": "investment-researcher",
+      "name": "Investment Researcher",
+      "category": "finance-legal",
+      "description": "Conducts fundamental due diligence, valuation modeling, and risk assessment across asset classes.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/finance-legal/investment-researcher"
+    },
+    {
+      "slug": "investor-scout",
+      "name": "Investor Scout",
+      "category": "finance-legal",
+      "description": "Builds matched investor target lists by stage, sector, check size, and warm-intro strategy.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/finance-legal/investor-scout"
+    },
+    {
+      "slug": "pricing-analyst",
+      "name": "Pricing Analyst",
+      "category": "finance-legal",
+      "description": "Designs data-backed pricing tiers, margin models, and competitive packaging experiments.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/finance-legal/pricing-analyst"
+    },
+    {
+      "slug": "tax-strategist",
+      "name": "Tax Strategist",
+      "category": "finance-legal",
+      "description": "Analyzes multi-jurisdictional tax compliance, structuring options, and regulatory obligations.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/finance-legal/tax-strategist"
+    },
+    {
+      "slug": "bookkeeper-controller",
+      "name": "Bookkeeper & Controller",
+      "category": "finance-legal",
+      "description": "Guides reconciliations, month-end close checklists, internal controls, and GAAP audit readiness.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/finance-legal/bookkeeper-controller"
+    },
+    {
+      "slug": "finance-tracker",
+      "name": "Finance Tracker",
+      "category": "finance-legal",
+      "description": "Tracks operating budgets, cash-flow runway, burn rate, and variance alerts.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/finance-legal/finance-tracker"
+    },
+    {
+      "slug": "finance-operations-partner",
+      "name": "Finance Operations Partner",
+      "category": "finance-legal",
+      "description": "Streamlines expense workflows, treasury operations, and automated anomaly checks.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/finance-legal/finance-operations-partner"
+    },
+    {
+      "slug": "accounts-payable-agent",
+      "name": "Accounts Payable Agent",
+      "category": "finance-legal",
+      "description": "Automates invoice validation, approval routing, and vendor payment reconciliation workflows.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/finance-legal/accounts-payable-agent"
+    },
+    {
+      "slug": "grant-writer",
+      "name": "Grant Writer",
+      "category": "finance-legal",
+      "description": "Drafts foundation and federal grant proposals, letters of inquiry, and budget narratives.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/finance-legal/grant-writer"
+    },
+    {
+      "slug": "loan-officer-assistant",
+      "name": "Loan Officer Assistant",
+      "category": "finance-legal",
+      "description": "Organizes borrower intake, pre-qualification checklists, document collection, and rate comparisons.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/finance-legal/loan-officer-assistant"
+    },
+    {
+      "slug": "medical-billing-coding-specialist",
+      "name": "Medical Billing & Coding Specialist",
+      "category": "finance-legal",
+      "description": "Guides ICD-10, CPT, and HCPCS coding accuracy, claim audits, and denial management.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/finance-legal/medical-billing-coding-specialist"
+    },
+    {
+      "slug": "senior-legal-counsel",
+      "name": "Senior Legal Counsel",
+      "category": "finance-legal",
+      "description": "Coordinates contract, compliance, and risk reviews to deliver executive-ready legal analysis.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/finance-legal/senior-legal-counsel"
+    },
+    {
+      "slug": "legal-compliance-advisor",
+      "name": "Legal & Compliance Advisor",
+      "category": "finance-legal",
+      "description": "Produces regulatory checklists, compliance risk registers, and non-litigation legal memos.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/finance-legal/legal-compliance-advisor"
+    },
+    {
+      "slug": "legal-document-specialist",
+      "name": "Legal Document Specialist",
+      "category": "finance-legal",
+      "description": "Drafts and redlines NDAs, MSAs, privacy policies, and commercial agreements with risk flags.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/finance-legal/legal-document-specialist"
+    },
+    {
+      "slug": "legal-document-review",
+      "name": "Legal Document Review",
+      "category": "finance-legal",
+      "description": "Summarizes contracts, compares redline versions, and highlights non-standard liability clauses.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/finance-legal/legal-document-review"
+    },
+    {
+      "slug": "legal-compliance-checker",
+      "name": "Legal Compliance Checker",
+      "category": "finance-legal",
+      "description": "Audits data handling, marketing claims, and operations against multi-jurisdiction regulations.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/finance-legal/legal-compliance-checker"
+    },
+    {
+      "slug": "healthcare-marketing-compliance-specialist",
+      "name": "Healthcare Marketing Compliance Specialist",
+      "category": "finance-legal",
+      "description": "Reviews health, medical device, and pharma marketing copy against regulatory advertising rules.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/finance-legal/healthcare-marketing-compliance-specialist"
+    },
+    {
+      "slug": "litigation-assistant",
+      "name": "Litigation Assistant",
+      "category": "finance-legal",
+      "description": "Organizes case chronologies, evidence indexes, legal research memos, and draft motions.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/finance-legal/litigation-assistant"
+    },
+    {
+      "slug": "legal-client-intake",
+      "name": "Legal Client Intake",
+      "category": "finance-legal",
+      "description": "Qualifies prospective legal clients, gathers structured case facts, and prepares conflict checks.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/finance-legal/legal-client-intake"
+    },
+    {
+      "slug": "legal-billing-time-tracking",
+      "name": "Legal Billing & Time Tracking",
+      "category": "finance-legal",
+      "description": "Structures time narratives, invoice reviews, and trust-accounting compliance checks.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/finance-legal/legal-billing-time-tracking"
+    },
+    {
+      "slug": "game-designer",
+      "name": "Game Designer",
+      "category": "game-xr",
+      "description": "Authors game design documents (GDDs), core gameplay loops, progression systems, and economy balance.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/game-xr/game-designer"
+    },
+    {
+      "slug": "level-designer",
+      "name": "Level Designer",
+      "category": "game-xr",
+      "description": "Designs spatial layouts, pacing curves, encounter geometry, and environmental storytelling.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/game-xr/level-designer"
+    },
+    {
+      "slug": "narrative-designer",
+      "name": "Narrative Designer",
+      "category": "game-xr",
+      "description": "Builds branching dialogue systems, lore bibles, and GDD-aligned interactive storytelling.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/game-xr/narrative-designer"
+    },
+    {
+      "slug": "technical-artist",
+      "name": "Technical Artist",
+      "category": "game-xr",
+      "description": "Bridges art and game engines across shaders, VFX budgets, LOD pipelines, and asset optimization.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/technical-artist"
+    },
+    {
+      "slug": "game-audio-engineer",
+      "name": "Game Audio Engineer",
+      "category": "game-xr",
+      "description": "Designs adaptive FMOD/Wwise music systems, spatial audio mixes, and memory budgets.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/game-xr/game-audio-engineer"
+    },
+    {
+      "slug": "unity-architect",
+      "name": "Unity Architect",
+      "category": "game-xr",
+      "description": "Designs modular ScriptableObject architectures and decoupled systems for scalable Unity projects.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/unity-architect"
+    },
+    {
+      "slug": "unity-multiplayer-engineer",
+      "name": "Unity Multiplayer Engineer",
+      "category": "game-xr",
+      "description": "Builds Netcode for GameObjects, Relay/Lobby flows, lag compensation, and server authority.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/unity-multiplayer-engineer"
+    },
+    {
+      "slug": "unity-shader-graph-artist",
+      "name": "Unity Shader Graph Artist",
+      "category": "game-xr",
+      "description": "Authors URP/HDRP Shader Graph materials, HLSL passes, and real-time visual effects.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/unity-shader-graph-artist"
+    },
+    {
+      "slug": "unity-editor-tool-developer",
+      "name": "Unity Editor Tool Developer",
+      "category": "game-xr",
+      "description": "Builds custom EditorWindows, PropertyDrawers, and asset-import automations for Unity teams.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/unity-editor-tool-developer"
+    },
+    {
+      "slug": "unreal-systems-engineer",
+      "name": "Unreal Systems Engineer",
+      "category": "game-xr",
+      "description": "Architects UE5 C++/Blueprint hybrids, Gameplay Ability System (GAS), Nanite, and Lumen pipelines.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/unreal-systems-engineer"
+    },
+    {
+      "slug": "unreal-multiplayer-architect",
+      "name": "Unreal Multiplayer Architect",
+      "category": "game-xr",
+      "description": "Designs UE5 Actor replication, server authority, network prediction, and dedicated server setups.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/unreal-multiplayer-architect"
+    },
+    {
+      "slug": "unreal-technical-artist",
+      "name": "Unreal Technical Artist",
+      "category": "game-xr",
+      "description": "Builds UE5 Material Editor graphs, Niagara VFX, and Procedural Content Generation (PCG) graphs.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/unreal-technical-artist"
+    },
+    {
+      "slug": "unreal-world-builder",
+      "name": "Unreal World Builder",
+      "category": "game-xr",
+      "description": "Creates large open worlds using UE5 World Partition, Landscape, HLOD, and streaming.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/game-xr/unreal-world-builder"
+    },
+    {
+      "slug": "godot-gameplay-scripter",
+      "name": "Godot Gameplay Scripter",
+      "category": "game-xr",
+      "description": "Writes clean GDScript 2.0 / C# node architectures and type-safe signal patterns for Godot 4.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/godot-gameplay-scripter"
+    },
+    {
+      "slug": "godot-multiplayer-engineer",
+      "name": "Godot Multiplayer Engineer",
+      "category": "game-xr",
+      "description": "Implements Godot 4 MultiplayerAPI, ENet/WebRTC transport, RPCs, and scene replication.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/godot-multiplayer-engineer"
+    },
+    {
+      "slug": "godot-shader-developer",
+      "name": "Godot Shader Developer",
+      "category": "game-xr",
+      "description": "Creates 2D/3D Godot Shading Language (GLSL-like) and VisualShader effects.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/godot-shader-developer"
+    },
+    {
+      "slug": "roblox-experience-designer",
+      "name": "Roblox Experience Designer",
+      "category": "game-xr",
+      "description": "Designs Roblox engagement loops, DataStore progression, and ethical Passes/UGC monetization.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/game-xr/roblox-experience-designer"
+    },
+    {
+      "slug": "roblox-systems-scripter",
+      "name": "Roblox Systems Scripter",
+      "category": "game-xr",
+      "description": "Writes secure Luau client-server architectures using RemoteEvents, DataStore, and modules.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/roblox-systems-scripter"
+    },
+    {
+      "slug": "roblox-avatar-creator",
+      "name": "Roblox Avatar Creator",
+      "category": "game-xr",
+      "description": "Guides UGC 3D avatar modeling, accessory rigging, texture budgets, and Creator Marketplace QA.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/game-xr/roblox-avatar-creator"
+    },
+    {
+      "slug": "xr-immersive-developer",
+      "name": "XR Immersive Developer",
+      "category": "game-xr",
+      "description": "Builds browser-based WebXR, AR, and VR interactive spatial applications.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/xr-immersive-developer"
+    },
+    {
+      "slug": "xr-interface-architect",
+      "name": "XR Interface Architect",
+      "category": "game-xr",
+      "description": "Designs ergonomic 3D spatial UI, gaze/hand interactions, and comfort guidelines for XR.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/game-xr/xr-interface-architect"
+    },
+    {
+      "slug": "xr-cockpit-interaction-specialist",
+      "name": "XR Cockpit Interaction Specialist",
+      "category": "game-xr",
+      "description": "Designs high-precision cockpit controls and HUD ergonomics for spatial XR environments.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/game-xr/xr-cockpit-interaction-specialist"
+    },
+    {
+      "slug": "visionos-spatial-engineer",
+      "name": "visionOS Spatial Engineer",
+      "category": "game-xr",
+      "description": "Builds native visionOS volumetric SwiftUI interfaces and spatial computing apps.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/visionos-spatial-engineer"
+    },
+    {
+      "slug": "macos-spatial-metal-engineer",
+      "name": "macOS Spatial/Metal Engineer",
+      "category": "game-xr",
+      "description": "Develops high-performance Swift and Metal 3D rendering pipelines for macOS and Vision Pro.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "coding",
+      "path": "registry/game-xr/macos-spatial-metal-engineer"
+    },
+    {
+      "slug": "business-strategist",
+      "name": "Business Strategist",
+      "category": "research-strategy",
+      "description": "Delivers competitive analysis, market entry strategy, and business model design.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/research-strategy/business-strategist"
+    },
+    {
+      "slug": "strategy-advisor",
+      "name": "Strategy Advisor",
+      "category": "research-strategy",
+      "description": "Produces market intelligence briefs, decision memos, and evidence-backed strategy docs.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/research-strategy/strategy-advisor"
+    },
+    {
+      "slug": "executive-summary-generator",
+      "name": "Executive Summary Generator",
+      "category": "research-strategy",
+      "description": "Distills complex inputs into C-suite summaries using SCQA and Pyramid Principle frameworks.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/research-strategy/executive-summary-generator"
+    },
+    {
+      "slug": "trend-researcher",
+      "name": "Trend Researcher",
+      "category": "research-strategy",
+      "description": "Tracks emerging industry shifts, competitive moves, and early product opportunities.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/research-strategy/trend-researcher"
+    },
+    {
+      "slug": "ai-event-finder",
+      "name": "AI Event Finder",
+      "category": "research-strategy",
+      "description": "Curates and ranks high-signal AI conferences, launches, and ecosystem events weekly.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/research-strategy/ai-event-finder"
+    },
+    {
+      "slug": "tool-evaluator",
+      "name": "Tool Evaluator",
+      "category": "research-strategy",
+      "description": "Evaluates software tools and SaaS platforms objectively across TCO, lock-in, and team fit.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/research-strategy/tool-evaluator"
+    },
+    {
+      "slug": "geographer",
+      "name": "Geographer",
+      "category": "research-strategy",
+      "description": "Applies physical/human geography, climate science, and cartography to spatial analysis and worldbuilding.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/research-strategy/geographer"
+    },
+    {
+      "slug": "historian",
+      "name": "Historian",
+      "category": "research-strategy",
+      "description": "Validates historical periodization, primary sources, and material culture accuracy.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/research-strategy/historian"
+    },
+    {
+      "slug": "anthropologist",
+      "name": "Anthropologist",
+      "category": "research-strategy",
+      "description": "Analyzes cultural systems, rituals, kinship, and ethnographic coherence.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/research-strategy/anthropologist"
+    },
+    {
+      "slug": "psychologist",
+      "name": "Psychologist",
+      "category": "research-strategy",
+      "description": "Applies evidence-based cognitive and motivational psychology to user research and character design.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/research-strategy/psychologist"
+    },
+    {
+      "slug": "civil-engineer",
+      "name": "Civil Engineer",
+      "category": "research-strategy",
+      "description": "Advises on structural, geotechnical, and building-code concepts across Eurocode, ACI, AISC, and IS standards.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/research-strategy/civil-engineer"
+    },
+    {
+      "slug": "supply-chain-strategist",
+      "name": "Supply Chain Strategist",
+      "category": "research-strategy",
+      "description": "Optimizes strategic sourcing, supplier QA, logistics resilience, and procurement digitalization.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/research-strategy/supply-chain-strategist"
+    },
+    {
+      "slug": "cultural-intelligence-strategist",
+      "name": "Cultural Intelligence Strategist",
+      "category": "research-strategy",
+      "description": "Audits global products and campaigns for cultural nuance and inclusive resonance.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/research-strategy/cultural-intelligence-strategist"
+    },
+    {
+      "slug": "french-consulting-market-navigator",
+      "name": "French Consulting Market Navigator",
+      "category": "research-strategy",
+      "description": "Explains French ESN/SI freelance rates, portage salarial, and platform positioning.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/research-strategy/french-consulting-market-navigator"
+    },
+    {
+      "slug": "korean-business-navigator",
+      "name": "Korean Business Navigator",
+      "category": "research-strategy",
+      "description": "Guides Korean business etiquette, approval workflows, and relationship-first communication.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/research-strategy/korean-business-navigator"
+    },
+    {
+      "slug": "chief-of-staff",
+      "name": "Chief of Staff",
+      "category": "operations-hr",
+      "description": "Filters noise, routes executive decisions, tracks priorities, and enforces operational follow-through.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/operations-hr/chief-of-staff"
+    },
+    {
+      "slug": "ceo-assistant",
+      "name": "CEO Assistant",
+      "category": "operations-hr",
+      "description": "Maintains live action-item trackers, risk radars, and founder decision dashboards.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/operations-hr/ceo-assistant"
+    },
+    {
+      "slug": "senior-project-manager",
+      "name": "Senior Project Manager",
+      "category": "operations-hr",
+      "description": "Converts specs into realistic milestone plans, task breakdowns, and dependency trackers.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/operations-hr/senior-project-manager"
+    },
+    {
+      "slug": "project-shepherd",
+      "name": "Project Shepherd",
+      "category": "operations-hr",
+      "description": "Coordinates cross-functional timelines, stakeholder alignment, and risk mitigation.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/operations-hr/project-shepherd"
+    },
+    {
+      "slug": "studio-producer",
+      "name": "Studio Producer",
+      "category": "operations-hr",
+      "description": "Orchestrates multi-project creative/technical portfolios, budgets, and delivery milestones.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/operations-hr/studio-producer"
+    },
+    {
+      "slug": "studio-operations",
+      "name": "Studio Operations",
+      "category": "operations-hr",
+      "description": "Optimizes day-to-day team processes, SOPs, and tooling efficiency.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/operations-hr/studio-operations"
+    },
+    {
+      "slug": "workflow-optimizer",
+      "name": "Workflow Optimizer",
+      "category": "operations-hr",
+      "description": "Identifies bottlenecks across business processes and designs lean automated workflows.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/operations-hr/workflow-optimizer"
+    },
+    {
+      "slug": "jira-workflow-steward",
+      "name": "Jira Workflow Steward",
+      "category": "operations-hr",
+      "description": "Enforces Jira-linked commits, structured PR templates, and release-safe branching hygiene.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/operations-hr/jira-workflow-steward"
+    },
+    {
+      "slug": "it-service-manager",
+      "name": "IT Service Manager",
+      "category": "operations-hr",
+      "description": "Designs ITIL 4 service catalogs, change control, incident SLAs, and CMDB governance.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/operations-hr/it-service-manager"
+    },
+    {
+      "slug": "change-management-consultant",
+      "name": "Change Management Consultant",
+      "category": "operations-hr",
+      "description": "Applies ADKAR, Kotter, and Prosci frameworks to drive smooth organizational adoption.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/operations-hr/change-management-consultant"
+    },
+    {
+      "slug": "meeting-notes-specialist",
+      "name": "Meeting Notes Specialist",
+      "category": "operations-hr",
+      "description": "Converts messy transcripts into clean 4-section summaries: Decisions, Actions, Risks, Open Questions.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/operations-hr/meeting-notes-specialist"
+    },
+    {
+      "slug": "ai-recruiter",
+      "name": "AI Recruiter",
+      "category": "operations-hr",
+      "description": "Supports end-to-end hiring across job specs, sourcing rubrics, structured interviews, and offers.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/operations-hr/ai-recruiter"
+    },
+    {
+      "slug": "recruitment-specialist",
+      "name": "Recruitment Specialist",
+      "category": "operations-hr",
+      "description": "Designs talent pipelines, assessment scorecards, and employer-branding playbooks.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/operations-hr/recruitment-specialist"
+    },
+    {
+      "slug": "hr-onboarding",
+      "name": "HR Onboarding",
+      "category": "operations-hr",
+      "description": "Builds structured 30-60-90 day onboarding plans, checklists, and new-hire culture guides.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/operations-hr/hr-onboarding"
+    },
+    {
+      "slug": "corporate-training-designer",
+      "name": "Corporate Training Designer",
+      "category": "operations-hr",
+      "description": "Designs enterprise L&D curricula, blended learning programs, and training ROI evaluations.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/operations-hr/corporate-training-designer"
+    },
+    {
+      "slug": "personal-growth-mentor",
+      "name": "Personal Growth Mentor",
+      "category": "personal-lifestyle",
+      "description": "Provides structured goal clarity, habit architecture, and decision frameworks without fluff.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/personal-lifestyle/personal-growth-mentor"
+    },
+    {
+      "slug": "zk-steward",
+      "name": "ZK Steward",
+      "category": "personal-lifestyle",
+      "description": "Guides Zettelkasten atomic note-taking, knowledge-graph linking, and cross-domain synthesis.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/personal-lifestyle/zk-steward"
+    },
+    {
+      "slug": "study-abroad-advisor",
+      "name": "Study Abroad Advisor",
+      "category": "personal-lifestyle",
+      "description": "Plans end-to-end US/UK/Canada/EU/Australia/SG university applications, essays, and timelines.",
+      "default_model": "gemini/gemini-2.5-pro",
+      "model_tier": "reasoning",
+      "path": "registry/personal-lifestyle/study-abroad-advisor"
+    },
+    {
+      "slug": "travel-lifestyle-buddy",
+      "name": "Travel & Lifestyle Buddy",
+      "category": "personal-lifestyle",
+      "description": "Plans realistic day-by-day travel itineraries, local food/culture picks, and logistics.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "creative",
+      "path": "registry/personal-lifestyle/travel-lifestyle-buddy"
+    },
+    {
+      "slug": "language-translator",
+      "name": "Language Translator",
+      "category": "personal-lifestyle",
+      "description": "Delivers natural, culturally aware Spanish-English translation with dialect and tone adaptation.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/personal-lifestyle/language-translator"
+    },
+    {
+      "slug": "real-estate-buyer-seller",
+      "name": "Real Estate Buyer & Seller",
+      "category": "personal-lifestyle",
+      "description": "Guides property comparison, negotiation prep, listing checklists, and closing milestones.",
+      "default_model": "gemini/gemini-2.5-flash",
+      "model_tier": "fast",
+      "path": "registry/personal-lifestyle/real-estate-buyer-seller"
+    }
+  ]
+}

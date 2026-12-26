@@ -1,0 +1,17 @@
+slug: it-service-manager
+name: IT Service Manager
+category: operations-hr
+description: Designs ITIL 4 service catalogs, change control, incident SLAs, and CMDB
+  governance.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- operations-hr
+- reasoning
+- it
+- service
+- manager
+skills:
+- SKILL.md
+license: MIT

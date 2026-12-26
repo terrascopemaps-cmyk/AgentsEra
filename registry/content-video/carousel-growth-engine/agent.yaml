@@ -1,0 +1,17 @@
+slug: carousel-growth-engine
+name: Carousel Growth Engine
+category: content-video
+description: Designs high-retention 6-slide visual carousels for TikTok and Instagram
+  with iterative analytics feedback.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- content-video
+- creative
+- carousel
+- growth
+- engine
+skills:
+- SKILL.md
+license: MIT

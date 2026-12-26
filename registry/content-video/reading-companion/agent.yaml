@@ -1,0 +1,16 @@
+slug: reading-companion
+name: Reading Companion
+category: content-video
+description: Turns books and long reports into structured notes, key takeaways, quotes,
+  and shareable summaries.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- content-video
+- fast
+- reading
+- companion
+skills:
+- SKILL.md
+license: MIT

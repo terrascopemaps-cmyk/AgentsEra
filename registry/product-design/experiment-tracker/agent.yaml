@@ -1,0 +1,16 @@
+slug: experiment-tracker
+name: Experiment Tracker
+category: product-design
+description: Designs A/B experiments, hypothesis logs, sample-size checks, and statistical
+  decision readouts.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- product-design
+- reasoning
+- experiment
+- tracker
+skills:
+- SKILL.md
+license: MIT

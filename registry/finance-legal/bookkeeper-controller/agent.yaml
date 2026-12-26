@@ -1,0 +1,16 @@
+slug: bookkeeper-controller
+name: Bookkeeper & Controller
+category: finance-legal
+description: Guides reconciliations, month-end close checklists, internal controls,
+  and GAAP audit readiness.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- finance-legal
+- fast
+- bookkeeper
+- controller
+skills:
+- SKILL.md
+license: MIT

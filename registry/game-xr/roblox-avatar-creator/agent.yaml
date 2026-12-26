@@ -1,0 +1,17 @@
+slug: roblox-avatar-creator
+name: Roblox Avatar Creator
+category: game-xr
+description: Guides UGC 3D avatar modeling, accessory rigging, texture budgets, and
+  Creator Marketplace QA.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- game-xr
+- creative
+- roblox
+- avatar
+- creator
+skills:
+- SKILL.md
+license: MIT

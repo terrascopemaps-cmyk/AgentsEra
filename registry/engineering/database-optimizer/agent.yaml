@@ -1,0 +1,16 @@
+slug: database-optimizer
+name: Database Optimizer
+category: engineering
+description: Optimizes PostgreSQL, MySQL, and distributed SQL schemas, indexing, query
+  plans, and throughput.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- database
+- optimizer
+skills:
+- SKILL.md
+license: MIT

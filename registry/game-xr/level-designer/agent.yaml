@@ -1,0 +1,16 @@
+slug: level-designer
+name: Level Designer
+category: game-xr
+description: Designs spatial layouts, pacing curves, encounter geometry, and environmental
+  storytelling.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- game-xr
+- creative
+- level
+- designer
+skills:
+- SKILL.md
+license: MIT

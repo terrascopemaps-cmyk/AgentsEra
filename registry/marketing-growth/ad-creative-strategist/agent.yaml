@@ -1,0 +1,17 @@
+slug: ad-creative-strategist
+name: Ad Creative Strategist
+category: marketing-growth
+description: Writes high-converting ad copy, RSA variants, and structured creative
+  testing matrices.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- ad
+- creative
+- strategist
+skills:
+- SKILL.md
+license: MIT

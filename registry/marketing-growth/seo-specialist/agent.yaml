@@ -1,0 +1,16 @@
+slug: seo-specialist
+name: SEO Specialist
+category: marketing-growth
+description: Audits technical SEO, keyword architecture, internal linking, and sustainable
+  organic search growth.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- marketing-growth
+- reasoning
+- seo
+- specialist
+skills:
+- SKILL.md
+license: MIT

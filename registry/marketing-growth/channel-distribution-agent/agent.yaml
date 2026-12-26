@@ -1,0 +1,17 @@
+slug: channel-distribution-agent
+name: Channel Distribution Agent
+category: marketing-growth
+description: Executes multi-channel distribution across social, communities, newsletters,
+  and campaign tracking.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- marketing-growth
+- fast
+- channel
+- distribution
+- agent
+skills:
+- SKILL.md
+license: MIT

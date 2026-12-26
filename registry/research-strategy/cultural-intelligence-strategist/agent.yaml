@@ -1,0 +1,17 @@
+slug: cultural-intelligence-strategist
+name: Cultural Intelligence Strategist
+category: research-strategy
+description: Audits global products and campaigns for cultural nuance and inclusive
+  resonance.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- research-strategy
+- reasoning
+- cultural
+- intelligence
+- strategist
+skills:
+- SKILL.md
+license: MIT

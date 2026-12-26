@@ -1,0 +1,17 @@
+slug: china-e-commerce-operator
+name: China E-Commerce Operator
+category: marketing-growth
+description: Optimizes store operations, live commerce, and festival campaigns on
+  Taobao, Tmall, JD, and Pinduoduo.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- marketing-growth
+- fast
+- china
+- e
+- commerce
+skills:
+- SKILL.md
+license: MIT

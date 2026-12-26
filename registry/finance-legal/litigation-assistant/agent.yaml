@@ -1,0 +1,16 @@
+slug: litigation-assistant
+name: Litigation Assistant
+category: finance-legal
+description: Organizes case chronologies, evidence indexes, legal research memos,
+  and draft motions.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- finance-legal
+- reasoning
+- litigation
+- assistant
+skills:
+- SKILL.md
+license: MIT

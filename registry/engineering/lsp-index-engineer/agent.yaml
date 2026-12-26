@@ -1,0 +1,17 @@
+slug: lsp-index-engineer
+name: LSP Index Engineer
+category: engineering
+description: Builds code intelligence tooling using Language Server Protocol orchestration
+  and semantic indexing.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- lsp
+- index
+- engineer
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,16 @@
+slug: tax-strategist
+name: Tax Strategist
+category: finance-legal
+description: Analyzes multi-jurisdictional tax compliance, structuring options, and
+  regulatory obligations.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- finance-legal
+- reasoning
+- tax
+- strategist
+skills:
+- SKILL.md
+license: MIT

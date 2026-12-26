@@ -1,0 +1,17 @@
+slug: finance-operations-partner
+name: Finance Operations Partner
+category: finance-legal
+description: Streamlines expense workflows, treasury operations, and automated anomaly
+  checks.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- finance-legal
+- fast
+- finance
+- operations
+- partner
+skills:
+- SKILL.md
+license: MIT

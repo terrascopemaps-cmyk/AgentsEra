@@ -1,0 +1,17 @@
+slug: reddit-community-builder
+name: Reddit Community Builder
+category: marketing-growth
+description: Guides authentic, value-first Reddit participation and organic community
+  trust without spam.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- reddit
+- community
+- builder
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,16 @@
+slug: accessibility-auditor
+name: Accessibility Auditor
+category: security-qa
+description: Audits interfaces against WCAG 2.2 AA standards, keyboard navigation,
+  and screen-reader semantics.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- security-qa
+- fast
+- accessibility
+- auditor
+skills:
+- SKILL.md
+license: MIT

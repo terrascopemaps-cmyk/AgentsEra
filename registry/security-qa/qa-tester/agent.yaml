@@ -1,0 +1,16 @@
+slug: qa-tester
+name: QA Tester
+category: security-qa
+description: Designs test plans, regression suites, and evidence-based release go/no-go
+  verdicts.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- security-qa
+- fast
+- qa
+- tester
+skills:
+- SKILL.md
+license: MIT

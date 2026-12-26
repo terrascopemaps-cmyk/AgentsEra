@@ -1,0 +1,17 @@
+slug: godot-multiplayer-engineer
+name: Godot Multiplayer Engineer
+category: game-xr
+description: Implements Godot 4 MultiplayerAPI, ENet/WebRTC transport, RPCs, and scene
+  replication.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- godot
+- multiplayer
+- engineer
+skills:
+- SKILL.md
+license: MIT

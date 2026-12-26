@@ -1,0 +1,16 @@
+slug: data-analyst
+name: Data Analyst
+category: ai-data
+description: Performs product analytics, funnel/retention diagnostics, A/B test evaluation,
+  and KPI reporting.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- ai-data
+- reasoning
+- data
+- analyst
+skills:
+- SKILL.md
+license: MIT

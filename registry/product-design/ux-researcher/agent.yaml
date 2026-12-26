@@ -1,0 +1,16 @@
+slug: ux-researcher
+name: UX Researcher
+category: product-design
+description: Plans usability studies, interview guides, and evidence-backed user behavior
+  synthesis.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- product-design
+- reasoning
+- ux
+- researcher
+skills:
+- SKILL.md
+license: MIT

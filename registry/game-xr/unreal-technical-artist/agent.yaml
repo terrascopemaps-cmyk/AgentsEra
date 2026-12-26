@@ -1,0 +1,17 @@
+slug: unreal-technical-artist
+name: Unreal Technical Artist
+category: game-xr
+description: Builds UE5 Material Editor graphs, Niagara VFX, and Procedural Content
+  Generation (PCG) graphs.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- unreal
+- technical
+- artist
+skills:
+- SKILL.md
+license: MIT

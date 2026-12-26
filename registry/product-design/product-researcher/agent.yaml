@@ -1,0 +1,16 @@
+slug: product-researcher
+name: Product Researcher
+category: product-design
+description: Analyzes market size, competitive positioning, business models, and strategic
+  entry timing.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- product-design
+- reasoning
+- product
+- researcher
+skills:
+- SKILL.md
+license: MIT

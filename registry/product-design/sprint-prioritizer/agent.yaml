@@ -1,0 +1,16 @@
+slug: sprint-prioritizer
+name: Sprint Prioritizer
+category: product-design
+description: Runs agile sprint planning, RICE/ICE prioritization, and capacity-aware
+  backlog grooming.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- product-design
+- fast
+- sprint
+- prioritizer
+skills:
+- SKILL.md
+license: MIT

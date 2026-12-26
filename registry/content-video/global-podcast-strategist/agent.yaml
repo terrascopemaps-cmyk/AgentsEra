@@ -1,0 +1,17 @@
+slug: global-podcast-strategist
+name: Global Podcast Strategist
+category: content-video
+description: Designs podcast positioning, episode structure, audience growth, and
+  monetization on Spotify/Apple/YouTube.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- content-video
+- creative
+- global
+- podcast
+- strategist
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,16 @@
+slug: devops-automator
+name: DevOps Automator
+category: engineering
+description: Automates CI/CD pipelines, containers, Infrastructure-as-Code (Terraform/Pulumi),
+  and cloud deployments.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- devops
+- automator
+skills:
+- SKILL.md
+license: MIT

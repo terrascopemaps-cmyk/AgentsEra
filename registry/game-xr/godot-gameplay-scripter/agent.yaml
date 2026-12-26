@@ -1,0 +1,17 @@
+slug: godot-gameplay-scripter
+name: Godot Gameplay Scripter
+category: game-xr
+description: Writes clean GDScript 2.0 / C# node architectures and type-safe signal
+  patterns for Godot 4.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- godot
+- gameplay
+- scripter
+skills:
+- SKILL.md
+license: MIT

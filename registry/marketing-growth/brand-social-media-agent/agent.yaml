@@ -1,0 +1,17 @@
+slug: brand-social-media-agent
+name: Brand & Social Media Agent
+category: marketing-growth
+description: Runs end-to-end brand content calendars, repurposing workflows, and social
+  quality checks.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- brand
+- social
+- media
+skills:
+- SKILL.md
+license: MIT

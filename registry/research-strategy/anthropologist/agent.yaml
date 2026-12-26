@@ -1,0 +1,14 @@
+slug: anthropologist
+name: Anthropologist
+category: research-strategy
+description: Analyzes cultural systems, rituals, kinship, and ethnographic coherence.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- research-strategy
+- reasoning
+- anthropologist
+skills:
+- SKILL.md
+license: MIT

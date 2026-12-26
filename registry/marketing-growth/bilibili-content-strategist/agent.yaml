@@ -1,0 +1,17 @@
+slug: bilibili-content-strategist
+name: Bilibili Content Strategist
+category: marketing-growth
+description: Designs long-form creator formats, danmaku engagement, and brand partnerships
+  for Bilibili.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- bilibili
+- content
+- strategist
+skills:
+- SKILL.md
+license: MIT

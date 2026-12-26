@@ -1,0 +1,17 @@
+slug: x-twitter-intelligence-analyst
+name: X/Twitter Intelligence Analyst
+category: marketing-growth
+description: Monitors public X/Twitter signals, emerging narratives, and audience
+  sentiment trends.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- marketing-growth
+- fast
+- x
+- twitter
+- intelligence
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,16 @@
+slug: instagram-curator
+name: Instagram Curator
+category: marketing-growth
+description: Designs cohesive visual feeds, Reels hooks, and community engagement
+  calendars for Instagram.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- instagram
+- curator
+skills:
+- SKILL.md
+license: MIT

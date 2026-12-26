@@ -1,0 +1,16 @@
+slug: api-tester
+name: API Tester
+category: security-qa
+description: Validates REST/GraphQL/gRPC contracts, edge cases, schema compliance,
+  and load characteristics.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- security-qa
+- coding
+- api
+- tester
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,16 @@
+slug: unity-architect
+name: Unity Architect
+category: game-xr
+description: Designs modular ScriptableObject architectures and decoupled systems
+  for scalable Unity projects.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- unity
+- architect
+skills:
+- SKILL.md
+license: MIT

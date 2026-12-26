@@ -1,0 +1,17 @@
+slug: offer-lead-gen-strategist
+name: Offer & Lead Gen Strategist
+category: marketing-growth
+description: Constructs high-converting value-equation offers, lead magnets, and multi-channel
+  acquisition funnels.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- offer
+- lead
+- gen
+skills:
+- SKILL.md
+license: MIT

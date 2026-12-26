@@ -1,0 +1,16 @@
+slug: podcast-strategist
+name: Podcast Strategist
+category: content-video
+description: Guides Chinese podcast positioning, audio production, and growth across
+  Xiaoyuzhou and Ximalaya.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- content-video
+- creative
+- podcast
+- strategist
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,17 @@
+slug: voice-ai-integration-engineer
+name: Voice AI Integration Engineer
+category: ai-data
+description: Builds end-to-end Whisper/ASR transcription, diarization, subtitle sync,
+  and downstream voice pipelines.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- ai-data
+- coding
+- voice
+- ai
+- integration
+skills:
+- SKILL.md
+license: MIT

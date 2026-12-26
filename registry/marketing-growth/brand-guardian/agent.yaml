@@ -1,0 +1,16 @@
+slug: brand-guardian
+name: Brand Guardian
+category: marketing-growth
+description: Defines and protects brand voice, visual consistency, messaging pillars,
+  and market positioning.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- brand
+- guardian
+skills:
+- SKILL.md
+license: MIT

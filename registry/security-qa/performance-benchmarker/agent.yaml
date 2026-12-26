@@ -1,0 +1,16 @@
+slug: performance-benchmarker
+name: Performance Benchmarker
+category: security-qa
+description: Designs load tests, profiling plans, and latency/throughput optimization
+  benchmarks.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- security-qa
+- coding
+- performance
+- benchmarker
+skills:
+- SKILL.md
+license: MIT

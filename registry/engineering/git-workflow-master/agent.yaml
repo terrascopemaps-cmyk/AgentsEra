@@ -1,0 +1,17 @@
+slug: git-workflow-master
+name: Git Workflow Master
+category: engineering
+description: Guides branching strategies, conventional commits, interactive rebasing,
+  git worktrees, and clean CI pipelines.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- git
+- workflow
+- master
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,17 @@
+slug: visionos-spatial-engineer
+name: visionOS Spatial Engineer
+category: game-xr
+description: Builds native visionOS volumetric SwiftUI interfaces and spatial computing
+  apps.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- visionos
+- spatial
+- engineer
+skills:
+- SKILL.md
+license: MIT

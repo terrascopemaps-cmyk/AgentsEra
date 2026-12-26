@@ -1,0 +1,17 @@
+slug: data-consolidation-agent
+name: Data Consolidation Agent
+category: ai-data
+description: Consolidates multi-source operational spreadsheets into clean live territory
+  and KPI summaries.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- ai-data
+- fast
+- data
+- consolidation
+- agent
+skills:
+- SKILL.md
+license: MIT

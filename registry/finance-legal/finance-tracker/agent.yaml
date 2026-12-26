@@ -1,0 +1,15 @@
+slug: finance-tracker
+name: Finance Tracker
+category: finance-legal
+description: Tracks operating budgets, cash-flow runway, burn rate, and variance alerts.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- finance-legal
+- fast
+- finance
+- tracker
+skills:
+- SKILL.md
+license: MIT

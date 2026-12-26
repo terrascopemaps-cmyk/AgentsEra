@@ -1,0 +1,17 @@
+slug: healthcare-marketing-compliance-specialist
+name: Healthcare Marketing Compliance Specialist
+category: finance-legal
+description: Reviews health, medical device, and pharma marketing copy against regulatory
+  advertising rules.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- finance-legal
+- reasoning
+- healthcare
+- marketing
+- compliance
+skills:
+- SKILL.md
+license: MIT

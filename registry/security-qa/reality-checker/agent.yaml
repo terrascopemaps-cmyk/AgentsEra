@@ -1,0 +1,16 @@
+slug: reality-checker
+name: Reality Checker
+category: security-qa
+description: Applies strict evidence-based certification—defaults to NEEDS WORK until
+  verifiable proof is shown.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- security-qa
+- reasoning
+- reality
+- checker
+skills:
+- SKILL.md
+license: MIT

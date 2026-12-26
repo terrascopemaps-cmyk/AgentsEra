@@ -1,0 +1,17 @@
+slug: feishu-integration-developer
+name: Feishu Integration Developer
+category: engineering
+description: Builds enterprise bots, approval workflows, webhooks, and Bitable automations
+  on the Feishu/Lark platform.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- feishu
+- integration
+- developer
+skills:
+- SKILL.md
+license: MIT

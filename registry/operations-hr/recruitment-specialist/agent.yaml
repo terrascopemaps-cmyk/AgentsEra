@@ -1,0 +1,16 @@
+slug: recruitment-specialist
+name: Recruitment Specialist
+category: operations-hr
+description: Designs talent pipelines, assessment scorecards, and employer-branding
+  playbooks.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- operations-hr
+- fast
+- recruitment
+- specialist
+skills:
+- SKILL.md
+license: MIT

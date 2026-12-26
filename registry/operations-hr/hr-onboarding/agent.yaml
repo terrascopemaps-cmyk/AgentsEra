@@ -1,0 +1,16 @@
+slug: hr-onboarding
+name: HR Onboarding
+category: operations-hr
+description: Builds structured 30-60-90 day onboarding plans, checklists, and new-hire
+  culture guides.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- operations-hr
+- fast
+- hr
+- onboarding
+skills:
+- SKILL.md
+license: MIT

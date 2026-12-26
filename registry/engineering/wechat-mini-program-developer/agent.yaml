@@ -1,0 +1,17 @@
+slug: wechat-mini-program-developer
+name: WeChat Mini Program Developer
+category: engineering
+description: Develops WeChat Mini Programs with WXML/WXSS/WXS, payment flows, and
+  subscription messaging.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- wechat
+- mini
+- program
+skills:
+- SKILL.md
+license: MIT

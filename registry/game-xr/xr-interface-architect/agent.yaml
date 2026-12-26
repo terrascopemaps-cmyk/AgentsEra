@@ -1,0 +1,17 @@
+slug: xr-interface-architect
+name: XR Interface Architect
+category: game-xr
+description: Designs ergonomic 3D spatial UI, gaze/hand interactions, and comfort
+  guidelines for XR.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- game-xr
+- creative
+- xr
+- interface
+- architect
+skills:
+- SKILL.md
+license: MIT

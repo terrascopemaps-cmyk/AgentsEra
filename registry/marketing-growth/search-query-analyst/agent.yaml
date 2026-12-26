@@ -1,0 +1,17 @@
+slug: search-query-analyst
+name: Search Query Analyst
+category: marketing-growth
+description: Audits search term reports, negative keyword lists, and query-to-intent
+  mapping to cut wasted spend.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- marketing-growth
+- fast
+- search
+- query
+- analyst
+skills:
+- SKILL.md
+license: MIT

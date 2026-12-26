@@ -1,0 +1,16 @@
+slug: document-generator
+name: Document Generator
+category: content-video
+description: Produces structured code-generated PDF, PPTX, DOCX, and XLSX deliverables
+  with clean formatting.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- content-video
+- coding
+- document
+- generator
+skills:
+- SKILL.md
+license: MIT

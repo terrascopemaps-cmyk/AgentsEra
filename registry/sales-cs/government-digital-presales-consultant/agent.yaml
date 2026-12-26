@@ -1,0 +1,17 @@
+slug: government-digital-presales-consultant
+name: Government Digital Presales Consultant
+category: sales-cs
+description: Supports public-sector IT bid prep, compliance mapping, and solution
+  architecture.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- sales-cs
+- reasoning
+- government
+- digital
+- presales
+skills:
+- SKILL.md
+license: MIT

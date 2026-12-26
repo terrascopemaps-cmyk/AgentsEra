@@ -1,0 +1,16 @@
+slug: zhihu-strategist
+name: Zhihu Strategist
+category: marketing-growth
+description: Builds domain authority and organic search traffic through structured
+  Q&A content on Zhihu.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- zhihu
+- strategist
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,16 @@
+slug: whimsy-injector
+name: Whimsy Injector
+category: product-design
+description: Adds thoughtful micro-copy, delight moments, and memorable personality
+  to product experiences.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- product-design
+- creative
+- whimsy
+- injector
+skills:
+- SKILL.md
+license: MIT

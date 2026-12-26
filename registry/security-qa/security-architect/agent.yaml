@@ -1,0 +1,16 @@
+slug: security-architect
+name: Security Architect
+category: security-qa
+description: Leads threat modeling, trust-boundary analysis, and defense-in-depth
+  reviews for web, API, and cloud systems.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- security-qa
+- reasoning
+- security
+- architect
+skills:
+- SKILL.md
+license: MIT

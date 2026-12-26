@@ -1,0 +1,17 @@
+slug: video-optimization-specialist
+name: Video Optimization Specialist
+category: content-video
+description: Optimizes YouTube packaging, CTR thumbnails, retention curves, chaptering,
+  and cross-platform syndication.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- content-video
+- creative
+- video
+- optimization
+- specialist
+skills:
+- SKILL.md
+license: MIT

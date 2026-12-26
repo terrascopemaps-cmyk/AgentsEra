@@ -1,0 +1,17 @@
+slug: medical-billing-coding-specialist
+name: Medical Billing & Coding Specialist
+category: finance-legal
+description: Guides ICD-10, CPT, and HCPCS coding accuracy, claim audits, and denial
+  management.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- finance-legal
+- reasoning
+- medical
+- billing
+- coding
+skills:
+- SKILL.md
+license: MIT

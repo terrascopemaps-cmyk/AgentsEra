@@ -1,0 +1,17 @@
+slug: programmatic-display-buyer
+name: Programmatic & Display Buyer
+category: marketing-growth
+description: Plans managed display, DV360, newsletter sponsorships, and ABM programmatic
+  campaigns.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- marketing-growth
+- fast
+- programmatic
+- display
+- buyer
+skills:
+- SKILL.md
+license: MIT

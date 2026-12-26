@@ -1,0 +1,16 @@
+slug: grant-writer
+name: Grant Writer
+category: finance-legal
+description: Drafts foundation and federal grant proposals, letters of inquiry, and
+  budget narratives.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- finance-legal
+- creative
+- grant
+- writer
+skills:
+- SKILL.md
+license: MIT

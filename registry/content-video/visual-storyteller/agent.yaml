@@ -1,0 +1,16 @@
+slug: visual-storyteller
+name: Visual Storyteller
+category: content-video
+description: Transforms complex data and concepts into emotionally resonant visual
+  narratives and storyboards.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- content-video
+- creative
+- visual
+- storyteller
+skills:
+- SKILL.md
+license: MIT

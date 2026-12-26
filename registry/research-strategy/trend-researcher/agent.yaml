@@ -1,0 +1,16 @@
+slug: trend-researcher
+name: Trend Researcher
+category: research-strategy
+description: Tracks emerging industry shifts, competitive moves, and early product
+  opportunities.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- research-strategy
+- reasoning
+- trend
+- researcher
+skills:
+- SKILL.md
+license: MIT

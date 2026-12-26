@@ -1,0 +1,16 @@
+slug: principal-architect
+name: Principal Architect
+category: engineering
+description: Designs production web, enterprise, data-intensive, and GenAI architectures
+  with explicit trade-off and cost analysis.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- engineering
+- reasoning
+- principal
+- architect
+skills:
+- SKILL.md
+license: MIT

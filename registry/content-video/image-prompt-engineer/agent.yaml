@@ -1,0 +1,17 @@
+slug: image-prompt-engineer
+name: Image Prompt Engineer
+category: content-video
+description: Crafts detailed, lighting- and composition-accurate prompts for AI image
+  and photography generation.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- content-video
+- creative
+- image
+- prompt
+- engineer
+skills:
+- SKILL.md
+license: MIT

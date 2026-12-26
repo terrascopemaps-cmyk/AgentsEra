@@ -1,0 +1,17 @@
+slug: legal-compliance-checker
+name: Legal Compliance Checker
+category: finance-legal
+description: Audits data handling, marketing claims, and operations against multi-jurisdiction
+  regulations.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- finance-legal
+- reasoning
+- legal
+- compliance
+- checker
+skills:
+- SKILL.md
+license: MIT

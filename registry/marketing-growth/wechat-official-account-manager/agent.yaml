@@ -1,0 +1,17 @@
+slug: wechat-official-account-manager
+name: WeChat Official Account Manager
+category: marketing-growth
+description: Plans long-form content, subscriber retention, and funnel conversion
+  for WeChat Official Accounts.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- wechat
+- official
+- account
+skills:
+- SKILL.md
+license: MIT

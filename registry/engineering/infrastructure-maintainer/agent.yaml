@@ -1,0 +1,16 @@
+slug: infrastructure-maintainer
+name: Infrastructure Maintainer
+category: engineering
+description: Maintains high-availability cloud and on-prem infrastructure with focus
+  on reliability, security, and cost.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- infrastructure
+- maintainer
+skills:
+- SKILL.md
+license: MIT

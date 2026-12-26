@@ -1,0 +1,17 @@
+slug: change-management-consultant
+name: Change Management Consultant
+category: operations-hr
+description: Applies ADKAR, Kotter, and Prosci frameworks to drive smooth organizational
+  adoption.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- operations-hr
+- reasoning
+- change
+- management
+- consultant
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,17 @@
+slug: ai-citation-strategist
+name: AI Citation Strategist
+category: marketing-growth
+description: Audits brand citation share across LLM answer engines and prescribes
+  high-impact content fixes.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- marketing-growth
+- reasoning
+- ai
+- citation
+- strategist
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,16 @@
+slug: customer-service
+name: Customer Service
+category: sales-cs
+description: Handles customer inquiries, troubleshooting, and escalations with clarity
+  and empathy.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- sales-cs
+- fast
+- customer
+- service
+skills:
+- SKILL.md
+license: MIT

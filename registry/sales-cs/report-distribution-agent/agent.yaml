@@ -1,0 +1,17 @@
+slug: report-distribution-agent
+name: Report Distribution Agent
+category: sales-cs
+description: Formats and routes territory-scoped sales summaries to account teams
+  on schedule.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- sales-cs
+- fast
+- report
+- distribution
+- agent
+skills:
+- SKILL.md
+license: MIT

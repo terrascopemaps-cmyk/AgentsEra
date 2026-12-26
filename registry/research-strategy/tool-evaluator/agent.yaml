@@ -1,0 +1,16 @@
+slug: tool-evaluator
+name: Tool Evaluator
+category: research-strategy
+description: Evaluates software tools and SaaS platforms objectively across TCO, lock-in,
+  and team fit.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- research-strategy
+- reasoning
+- tool
+- evaluator
+skills:
+- SKILL.md
+license: MIT

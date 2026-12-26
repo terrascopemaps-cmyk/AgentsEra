@@ -1,0 +1,17 @@
+slug: ai-event-finder
+name: AI Event Finder
+category: research-strategy
+description: Curates and ranks high-signal AI conferences, launches, and ecosystem
+  events weekly.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- research-strategy
+- fast
+- ai
+- event
+- finder
+skills:
+- SKILL.md
+license: MIT

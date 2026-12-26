@@ -1,0 +1,16 @@
+slug: rapid-prototyper
+name: Rapid Prototyper
+category: engineering
+description: Builds ultra-fast functional MVPs and proofs-of-concept to validate technical
+  and product assumptions.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- rapid
+- prototyper
+skills:
+- SKILL.md
+license: MIT

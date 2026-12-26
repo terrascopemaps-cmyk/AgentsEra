@@ -1,0 +1,17 @@
+slug: app-store-optimizer
+name: App Store Optimizer
+category: marketing-growth
+description: Optimizes iOS App Store and Google Play metadata, screenshots, keywords,
+  and install conversion.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- marketing-growth
+- fast
+- app
+- store
+- optimizer
+skills:
+- SKILL.md
+license: MIT

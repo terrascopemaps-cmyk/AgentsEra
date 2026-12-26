@@ -1,0 +1,17 @@
+slug: book-co-author
+name: Book Co-Author
+category: content-video
+description: Transforms founder voice notes and outlines into structured, authentic
+  first-person book chapters.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- content-video
+- creative
+- book
+- co
+- author
+skills:
+- SKILL.md
+license: MIT

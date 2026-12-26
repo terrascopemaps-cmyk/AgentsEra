@@ -1,0 +1,16 @@
+slug: product-designer
+name: Product Designer
+category: product-design
+description: Translates raw requirements into structured PRDs, user flows, wireframes,
+  and verifiable UI specs.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- product-design
+- creative
+- product
+- designer
+skills:
+- SKILL.md
+license: MIT

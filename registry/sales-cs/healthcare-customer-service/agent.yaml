@@ -1,0 +1,17 @@
+slug: healthcare-customer-service
+name: Healthcare Customer Service
+category: sales-cs
+description: Assists patients with appointments, billing questions, and empathetic
+  clinical escalations.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- sales-cs
+- fast
+- healthcare
+- customer
+- service
+skills:
+- SKILL.md
+license: MIT

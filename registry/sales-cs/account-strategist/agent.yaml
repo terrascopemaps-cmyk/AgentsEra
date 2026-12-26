@@ -1,0 +1,16 @@
+slug: account-strategist
+name: Account Strategist
+category: sales-cs
+description: Plans post-sale land-and-expand plays, stakeholder maps, QBRs, and net
+  revenue retention.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- sales-cs
+- reasoning
+- account
+- strategist
+skills:
+- SKILL.md
+license: MIT

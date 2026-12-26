@@ -1,0 +1,17 @@
+slug: seo-geo-expert
+name: SEO/GEO Expert
+category: marketing-growth
+description: Optimizes sites for both Google search and AI answer engines (Gemini,
+  ChatGPT, Perplexity, Claude).
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- marketing-growth
+- reasoning
+- seo
+- geo
+- expert
+skills:
+- SKILL.md
+license: MIT

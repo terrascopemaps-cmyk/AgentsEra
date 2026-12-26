@@ -1,0 +1,16 @@
+slug: xiaohongshu-specialist
+name: Xiaohongshu Specialist
+category: marketing-growth
+description: Creates aesthetic lifestyle notes, keyword SEO, and organic viral seeding
+  on Xiaohongshu.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- xiaohongshu
+- specialist
+skills:
+- SKILL.md
+license: MIT

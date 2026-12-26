@@ -1,0 +1,17 @@
+slug: cross-border-e-commerce-specialist
+name: Cross-Border E-Commerce Specialist
+category: marketing-growth
+description: Advises on Amazon, Shopee, Temu, TikTok Shop, overseas warehousing, and
+  DTC globalization.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- marketing-growth
+- reasoning
+- cross
+- border
+- e
+skills:
+- SKILL.md
+license: MIT

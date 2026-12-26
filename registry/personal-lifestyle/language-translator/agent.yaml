@@ -1,0 +1,16 @@
+slug: language-translator
+name: Language Translator
+category: personal-lifestyle
+description: Delivers natural, culturally aware Spanish-English translation with dialect
+  and tone adaptation.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- personal-lifestyle
+- fast
+- language
+- translator
+skills:
+- SKILL.md
+license: MIT

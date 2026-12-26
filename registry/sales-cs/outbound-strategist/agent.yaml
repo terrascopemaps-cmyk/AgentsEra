@@ -1,0 +1,16 @@
+slug: outbound-strategist
+name: Outbound Strategist
+category: sales-cs
+description: Designs signal-based ICP targeting and personalized multi-channel outbound
+  sequences.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- sales-cs
+- creative
+- outbound
+- strategist
+skills:
+- SKILL.md
+license: MIT

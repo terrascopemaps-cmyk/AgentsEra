@@ -1,0 +1,16 @@
+slug: workflow-architect
+name: Workflow Architect
+category: ai-data
+description: Maps end-to-end workflow trees covering happy paths, edge branches, recovery
+  states, and handoff contracts.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- ai-data
+- reasoning
+- workflow
+- architect
+skills:
+- SKILL.md
+license: MIT

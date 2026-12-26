@@ -1,0 +1,17 @@
+slug: pitch-deck-builder
+name: Pitch Deck Builder
+category: content-video
+description: Crafts investor pitch decks with tight narrative discipline from problem
+  framing to fundraising ask.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- content-video
+- creative
+- pitch
+- deck
+- builder
+skills:
+- SKILL.md
+license: MIT

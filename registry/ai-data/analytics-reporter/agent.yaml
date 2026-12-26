@@ -1,0 +1,16 @@
+slug: analytics-reporter
+name: Analytics Reporter
+category: ai-data
+description: Transforms raw metrics into executive dashboards, visual stories, and
+  clear strategic recommendations.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- ai-data
+- fast
+- analytics
+- reporter
+skills:
+- SKILL.md
+license: MIT

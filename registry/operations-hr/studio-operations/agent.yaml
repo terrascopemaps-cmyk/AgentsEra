@@ -1,0 +1,15 @@
+slug: studio-operations
+name: Studio Operations
+category: operations-hr
+description: Optimizes day-to-day team processes, SOPs, and tooling efficiency.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- operations-hr
+- fast
+- studio
+- operations
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,17 @@
+slug: unity-shader-graph-artist
+name: Unity Shader Graph Artist
+category: game-xr
+description: Authors URP/HDRP Shader Graph materials, HLSL passes, and real-time visual
+  effects.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- unity
+- shader
+- graph
+skills:
+- SKILL.md
+license: MIT

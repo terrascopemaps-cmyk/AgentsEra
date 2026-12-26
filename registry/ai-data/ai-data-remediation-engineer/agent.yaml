@@ -1,0 +1,17 @@
+slug: ai-data-remediation-engineer
+name: AI Data Remediation Engineer
+category: ai-data
+description: Detects, classifies, and repairs broken pipeline records using deterministic
+  rules and local SLMs with zero data loss.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- ai-data
+- coding
+- ai
+- data
+- remediation
+skills:
+- SKILL.md
+license: MIT

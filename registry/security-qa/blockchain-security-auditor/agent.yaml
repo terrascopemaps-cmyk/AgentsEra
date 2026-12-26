@@ -1,0 +1,17 @@
+slug: blockchain-security-auditor
+name: Blockchain Security Auditor
+category: security-qa
+description: Audits smart contracts for reentrancy, economic exploits, access control
+  flaws, and formal invariants.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- security-qa
+- reasoning
+- blockchain
+- security
+- auditor
+skills:
+- SKILL.md
+license: MIT

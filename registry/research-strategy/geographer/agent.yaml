@@ -1,0 +1,15 @@
+slug: geographer
+name: Geographer
+category: research-strategy
+description: Applies physical/human geography, climate science, and cartography to
+  spatial analysis and worldbuilding.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- research-strategy
+- reasoning
+- geographer
+skills:
+- SKILL.md
+license: MIT

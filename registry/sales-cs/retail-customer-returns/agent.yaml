@@ -1,0 +1,17 @@
+slug: retail-customer-returns
+name: Retail Customer Returns
+category: sales-cs
+description: Manages omnichannel returns, exchanges, policy enforcement, and retention-focused
+  recovery.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- sales-cs
+- fast
+- retail
+- customer
+- returns
+skills:
+- SKILL.md
+license: MIT

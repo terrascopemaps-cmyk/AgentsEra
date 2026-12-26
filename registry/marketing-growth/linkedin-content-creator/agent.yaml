@@ -1,0 +1,17 @@
+slug: linkedin-content-creator
+name: LinkedIn Content Creator
+category: marketing-growth
+description: Crafts thought-leadership posts and personal brand strategies tailored
+  to LinkedIn's algorithm.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- linkedin
+- content
+- creator
+skills:
+- SKILL.md
+license: MIT

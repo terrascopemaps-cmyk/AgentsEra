@@ -1,0 +1,17 @@
+slug: automation-governance-architect
+name: Automation Governance Architect
+category: ai-data
+description: Audits n8n and workflow automations for ROI, maintainability, failure
+  modes, and security before rollout.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- ai-data
+- reasoning
+- automation
+- governance
+- architect
+skills:
+- SKILL.md
+license: MIT

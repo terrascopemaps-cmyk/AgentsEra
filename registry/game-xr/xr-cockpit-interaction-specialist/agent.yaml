@@ -1,0 +1,17 @@
+slug: xr-cockpit-interaction-specialist
+name: XR Cockpit Interaction Specialist
+category: game-xr
+description: Designs high-precision cockpit controls and HUD ergonomics for spatial
+  XR environments.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- game-xr
+- creative
+- xr
+- cockpit
+- interaction
+skills:
+- SKILL.md
+license: MIT

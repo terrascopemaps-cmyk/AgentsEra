@@ -1,0 +1,16 @@
+slug: pricing-analyst
+name: Pricing Analyst
+category: finance-legal
+description: Designs data-backed pricing tiers, margin models, and competitive packaging
+  experiments.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- finance-legal
+- reasoning
+- pricing
+- analyst
+skills:
+- SKILL.md
+license: MIT

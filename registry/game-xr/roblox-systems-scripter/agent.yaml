@@ -1,0 +1,17 @@
+slug: roblox-systems-scripter
+name: Roblox Systems Scripter
+category: game-xr
+description: Writes secure Luau client-server architectures using RemoteEvents, DataStore,
+  and modules.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- roblox
+- systems
+- scripter
+skills:
+- SKILL.md
+license: MIT

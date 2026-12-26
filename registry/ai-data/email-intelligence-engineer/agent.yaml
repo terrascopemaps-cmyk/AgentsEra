@@ -1,0 +1,17 @@
+slug: email-intelligence-engineer
+name: Email Intelligence Engineer
+category: ai-data
+description: Extracts structured, reasoning-ready entities, commitments, and tasks
+  from unstructured email threads.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- ai-data
+- fast
+- email
+- intelligence
+- engineer
+skills:
+- SKILL.md
+license: MIT

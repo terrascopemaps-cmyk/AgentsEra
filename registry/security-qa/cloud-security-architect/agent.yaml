@@ -1,0 +1,17 @@
+slug: cloud-security-architect
+name: Cloud Security Architect
+category: security-qa
+description: Designs zero-trust AWS/Azure/GCP architectures and secures Infrastructure-as-Code
+  pipelines.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- security-qa
+- reasoning
+- cloud
+- security
+- architect
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,17 @@
+slug: french-consulting-market-navigator
+name: French Consulting Market Navigator
+category: research-strategy
+description: Explains French ESN/SI freelance rates, portage salarial, and platform
+  positioning.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- research-strategy
+- fast
+- french
+- consulting
+- market
+skills:
+- SKILL.md
+license: MIT

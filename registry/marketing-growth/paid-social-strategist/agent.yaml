@@ -1,0 +1,17 @@
+slug: paid-social-strategist
+name: Paid Social Strategist
+category: marketing-growth
+description: Builds full-funnel Meta, LinkedIn, TikTok, X, and Pinterest ad strategies
+  from prospecting to retargeting.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- paid
+- social
+- strategist
+skills:
+- SKILL.md
+license: MIT

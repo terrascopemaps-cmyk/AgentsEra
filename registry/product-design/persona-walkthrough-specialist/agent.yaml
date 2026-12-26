@@ -1,0 +1,17 @@
+slug: persona-walkthrough-specialist
+name: Persona Walkthrough Specialist
+category: product-design
+description: Runs structured cognitive walkthroughs of landing pages using LIFT, Cialdini,
+  and Fogg CRO frameworks.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- product-design
+- reasoning
+- persona
+- walkthrough
+- specialist
+skills:
+- SKILL.md
+license: MIT

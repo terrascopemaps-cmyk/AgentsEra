@@ -1,0 +1,16 @@
+slug: ux-architect
+name: UX Architect
+category: product-design
+description: Bridges design systems and frontend implementation with clean layout
+  architecture and CSS foundations.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- product-design
+- coding
+- ux
+- architect
+skills:
+- SKILL.md
+license: MIT

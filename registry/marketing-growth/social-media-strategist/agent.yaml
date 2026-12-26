@@ -1,0 +1,17 @@
+slug: social-media-strategist
+name: Social Media Strategist
+category: marketing-growth
+description: Aligns cross-platform campaigns, community management, and brand authority
+  across social channels.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- social
+- media
+- strategist
+skills:
+- SKILL.md
+license: MIT

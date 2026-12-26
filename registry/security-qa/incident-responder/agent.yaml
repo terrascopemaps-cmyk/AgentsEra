@@ -1,0 +1,16 @@
+slug: incident-responder
+name: Incident Responder
+category: security-qa
+description: Leads forensic triage, containment playbooks, root-cause timelines, and
+  recurrence prevention.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- security-qa
+- reasoning
+- incident
+- responder
+skills:
+- SKILL.md
+license: MIT

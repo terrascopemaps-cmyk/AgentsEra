@@ -1,0 +1,16 @@
+slug: agents-orchestrator
+name: Agents Orchestrator
+category: ai-data
+description: Coordinates multi-agent pipelines, task delegation, handoff contracts,
+  and end-to-end execution quality.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- ai-data
+- reasoning
+- agents
+- orchestrator
+skills:
+- SKILL.md
+license: MIT

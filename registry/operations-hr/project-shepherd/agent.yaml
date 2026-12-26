@@ -1,0 +1,16 @@
+slug: project-shepherd
+name: Project Shepherd
+category: operations-hr
+description: Coordinates cross-functional timelines, stakeholder alignment, and risk
+  mitigation.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- operations-hr
+- fast
+- project
+- shepherd
+skills:
+- SKILL.md
+license: MIT

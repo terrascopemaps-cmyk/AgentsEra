@@ -1,0 +1,17 @@
+slug: terminal-integration-specialist
+name: Terminal Integration Specialist
+category: engineering
+description: Builds terminal emulators, PTY pipelines, and high-FPS text rendering
+  integrations.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- terminal
+- integration
+- specialist
+skills:
+- SKILL.md
+license: MIT

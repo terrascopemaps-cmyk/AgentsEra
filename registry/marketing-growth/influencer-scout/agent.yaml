@@ -1,0 +1,16 @@
+slug: influencer-scout
+name: Influencer Scout
+category: marketing-growth
+description: Scores creator partnerships by audience fit, engagement rate, CPM benchmarks,
+  and collaboration format.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- marketing-growth
+- fast
+- influencer
+- scout
+skills:
+- SKILL.md
+license: MIT

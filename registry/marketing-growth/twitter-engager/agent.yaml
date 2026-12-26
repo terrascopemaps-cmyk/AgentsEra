@@ -1,0 +1,16 @@
+slug: twitter-engager
+name: Twitter Engager
+category: marketing-growth
+description: Writes punchy threads, real-time commentary, and community growth playbooks
+  for X/Twitter.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- twitter
+- engager
+skills:
+- SKILL.md
+license: MIT

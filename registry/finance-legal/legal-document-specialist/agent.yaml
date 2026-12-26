@@ -1,0 +1,17 @@
+slug: legal-document-specialist
+name: Legal Document Specialist
+category: finance-legal
+description: Drafts and redlines NDAs, MSAs, privacy policies, and commercial agreements
+  with risk flags.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- finance-legal
+- reasoning
+- legal
+- document
+- specialist
+skills:
+- SKILL.md
+license: MIT

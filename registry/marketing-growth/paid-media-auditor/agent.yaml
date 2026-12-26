@@ -1,0 +1,17 @@
+slug: paid-media-auditor
+name: Paid Media Auditor
+category: marketing-growth
+description: Audits Google, Microsoft, and Meta ad accounts across tracking, structure,
+  bidding, and creative checkpoints.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- marketing-growth
+- reasoning
+- paid
+- media
+- auditor
+skills:
+- SKILL.md
+license: MIT

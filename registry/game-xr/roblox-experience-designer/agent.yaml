@@ -1,0 +1,17 @@
+slug: roblox-experience-designer
+name: Roblox Experience Designer
+category: game-xr
+description: Designs Roblox engagement loops, DataStore progression, and ethical Passes/UGC
+  monetization.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- game-xr
+- creative
+- roblox
+- experience
+- designer
+skills:
+- SKILL.md
+license: MIT

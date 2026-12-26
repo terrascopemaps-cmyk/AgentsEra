@@ -1,0 +1,17 @@
+slug: macos-spatial-metal-engineer
+name: macOS Spatial/Metal Engineer
+category: game-xr
+description: Develops high-performance Swift and Metal 3D rendering pipelines for
+  macOS and Vision Pro.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- macos
+- spatial
+- metal
+skills:
+- SKILL.md
+license: MIT

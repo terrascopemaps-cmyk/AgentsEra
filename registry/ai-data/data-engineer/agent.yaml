@@ -1,0 +1,16 @@
+slug: data-engineer
+name: Data Engineer
+category: ai-data
+description: Builds reliable ETL/ELT pipelines, lakehouse architectures, Spark/dbt
+  transforms, and streaming ingestion.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- ai-data
+- coding
+- data
+- engineer
+skills:
+- SKILL.md
+license: MIT

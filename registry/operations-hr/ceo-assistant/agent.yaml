@@ -1,0 +1,16 @@
+slug: ceo-assistant
+name: CEO Assistant
+category: operations-hr
+description: Maintains live action-item trackers, risk radars, and founder decision
+  dashboards.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- operations-hr
+- fast
+- ceo
+- assistant
+skills:
+- SKILL.md
+license: MIT

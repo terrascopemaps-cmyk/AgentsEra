@@ -1,0 +1,17 @@
+slug: legal-document-review
+name: Legal Document Review
+category: finance-legal
+description: Summarizes contracts, compares redline versions, and highlights non-standard
+  liability clauses.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- finance-legal
+- reasoning
+- legal
+- document
+- review
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,15 @@
+slug: psychologist
+name: Psychologist
+category: research-strategy
+description: Applies evidence-based cognitive and motivational psychology to user
+  research and character design.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- research-strategy
+- reasoning
+- psychologist
+skills:
+- SKILL.md
+license: MIT

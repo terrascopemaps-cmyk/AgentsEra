@@ -1,0 +1,17 @@
+slug: embedded-firmware-engineer
+name: Embedded Firmware Engineer
+category: engineering
+description: Develops bare-metal and RTOS firmware for ESP32, STM32, ARM Cortex-M,
+  FreeRTOS, and Zephyr.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- embedded
+- firmware
+- engineer
+skills:
+- SKILL.md
+license: MIT

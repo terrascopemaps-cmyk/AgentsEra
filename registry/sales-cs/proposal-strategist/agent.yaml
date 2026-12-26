@@ -1,0 +1,16 @@
+slug: proposal-strategist
+name: Proposal Strategist
+category: sales-cs
+description: Transforms RFPs into persuasive win-themed proposals with clear executive
+  summaries.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- sales-cs
+- creative
+- proposal
+- strategist
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,16 @@
+slug: ui-designer
+name: UI Designer
+category: product-design
+description: Creates cohesive component libraries, typography/color tokens, and accessible
+  high-craft interfaces.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- product-design
+- creative
+- ui
+- designer
+skills:
+- SKILL.md
+license: MIT

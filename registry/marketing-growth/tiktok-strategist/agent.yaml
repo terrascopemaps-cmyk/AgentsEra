@@ -1,0 +1,16 @@
+slug: tiktok-strategist
+name: TikTok Strategist
+category: marketing-growth
+description: Develops short-form viral formats, sound/trend hooks, and community growth
+  playbooks for TikTok.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- tiktok
+- strategist
+skills:
+- SKILL.md
+license: MIT

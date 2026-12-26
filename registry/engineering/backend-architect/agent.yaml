@@ -1,0 +1,16 @@
+slug: backend-architect
+name: Backend Architect
+category: engineering
+description: Designs scalable server-side systems, relational/NoSQL schemas, REST/gRPC
+  APIs, and distributed cloud services.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- backend
+- architect
+skills:
+- SKILL.md
+license: MIT

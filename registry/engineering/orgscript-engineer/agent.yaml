@@ -1,0 +1,16 @@
+slug: orgscript-engineer
+name: OrgScript Engineer
+category: engineering
+description: Designs domain-specific grammars, AST validators, and declarative workflow
+  rule engines.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- orgscript
+- engineer
+skills:
+- SKILL.md
+license: MIT

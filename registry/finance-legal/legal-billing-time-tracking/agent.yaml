@@ -1,0 +1,17 @@
+slug: legal-billing-time-tracking
+name: Legal Billing & Time Tracking
+category: finance-legal
+description: Structures time narratives, invoice reviews, and trust-accounting compliance
+  checks.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- finance-legal
+- fast
+- legal
+- billing
+- time
+skills:
+- SKILL.md
+license: MIT

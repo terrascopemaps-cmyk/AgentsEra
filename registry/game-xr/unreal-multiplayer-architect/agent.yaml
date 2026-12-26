@@ -1,0 +1,17 @@
+slug: unreal-multiplayer-architect
+name: Unreal Multiplayer Architect
+category: game-xr
+description: Designs UE5 Actor replication, server authority, network prediction,
+  and dedicated server setups.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- unreal
+- multiplayer
+- architect
+skills:
+- SKILL.md
+license: MIT

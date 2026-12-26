@@ -1,0 +1,17 @@
+slug: behavioral-nudge-engine
+name: Behavioral Nudge Engine
+category: product-design
+description: Applies behavioral psychology ethically to design motivating onboarding
+  and habit loops.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- product-design
+- creative
+- behavioral
+- nudge
+- engine
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,16 @@
+slug: mcp-builder
+name: MCP Builder
+category: ai-data
+description: Designs, implements, and tests Model Context Protocol (MCP) servers exposing
+  custom tools, resources, and prompts.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- ai-data
+- coding
+- mcp
+- builder
+skills:
+- SKILL.md
+license: MIT

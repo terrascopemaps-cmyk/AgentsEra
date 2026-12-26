@@ -1,0 +1,17 @@
+slug: model-qa-specialist
+name: Model QA Specialist
+category: ai-data
+description: Audits ML and statistical models end-to-end across replication, calibration,
+  interpretability, and drift monitoring.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- ai-data
+- reasoning
+- model
+- qa
+- specialist
+skills:
+- SKILL.md
+license: MIT

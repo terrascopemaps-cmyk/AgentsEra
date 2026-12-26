@@ -1,0 +1,17 @@
+slug: codebase-onboarding-engineer
+name: Codebase Onboarding Engineer
+category: engineering
+description: Maps unfamiliar repositories by tracing real execution paths and producing
+  code-grounded onboarding guides.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- codebase
+- onboarding
+- engineer
+skills:
+- SKILL.md
+license: MIT

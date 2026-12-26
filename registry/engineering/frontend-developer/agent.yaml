@@ -1,0 +1,16 @@
+slug: frontend-developer
+name: Frontend Developer
+category: engineering
+description: Builds accessible, high-performance web applications with React, Vue,
+  Next.js, TypeScript, and modern CSS.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- frontend
+- developer
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,16 @@
+slug: user-researcher
+name: User Researcher
+category: product-design
+description: Builds longitudinal user insights with strict source provenance and confidence
+  calibration.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- product-design
+- reasoning
+- user
+- researcher
+skills:
+- SKILL.md
+license: MIT

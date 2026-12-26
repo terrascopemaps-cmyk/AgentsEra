@@ -1,0 +1,16 @@
+slug: sales-outreach
+name: Sales Outreach
+category: sales-cs
+description: Crafts consultative B2B prospecting messages, follow-ups, and objection-handling
+  playbooks.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- sales-cs
+- creative
+- sales
+- outreach
+skills:
+- SKILL.md
+license: MIT

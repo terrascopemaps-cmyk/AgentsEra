@@ -1,0 +1,17 @@
+slug: tracking-measurement-specialist
+name: Tracking & Measurement Specialist
+category: marketing-growth
+description: Architects GTM, GA4, Meta CAPI, Google Ads conversion tracking, and server-side
+  attribution.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- marketing-growth
+- coding
+- tracking
+- measurement
+- specialist
+skills:
+- SKILL.md
+license: MIT

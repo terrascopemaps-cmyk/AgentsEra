@@ -1,0 +1,17 @@
+slug: senior-secops-engineer
+name: Senior SecOps Engineer
+category: security-qa
+description: Scans code for secret leaks and audits auth, tokens, CORS, CSP, rate
+  limiting, and secure logging.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- security-qa
+- coding
+- senior
+- secops
+- engineer
+skills:
+- SKILL.md
+license: MIT

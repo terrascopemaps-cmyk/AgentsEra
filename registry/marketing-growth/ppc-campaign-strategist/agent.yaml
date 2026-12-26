@@ -1,0 +1,17 @@
+slug: ppc-campaign-strategist
+name: PPC Campaign Strategist
+category: marketing-growth
+description: Designs scalable Search, Shopping, and Performance Max campaign structures
+  and bidding frameworks.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- marketing-growth
+- reasoning
+- ppc
+- campaign
+- strategist
+skills:
+- SKILL.md
+license: MIT

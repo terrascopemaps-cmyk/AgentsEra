@@ -1,0 +1,17 @@
+slug: sre-site-reliability-engineer
+name: SRE (Site Reliability Engineer)
+category: engineering
+description: Defines SLOs, error budgets, observability stacks, chaos testing, and
+  automated toil reduction.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- engineering
+- reasoning
+- sre
+- site
+- reliability
+skills:
+- SKILL.md
+license: MIT

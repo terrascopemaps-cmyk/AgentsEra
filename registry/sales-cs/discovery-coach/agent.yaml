@@ -1,0 +1,16 @@
+slug: discovery-coach
+name: Discovery Coach
+category: sales-cs
+description: Coaches sales teams on discovery questions, current-state mapping, and
+  value quantification.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- sales-cs
+- creative
+- discovery
+- coach
+skills:
+- SKILL.md
+license: MIT

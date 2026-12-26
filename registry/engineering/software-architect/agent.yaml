@@ -1,0 +1,16 @@
+slug: software-architect
+name: Software Architect
+category: engineering
+description: Leads domain-driven design, system architecture patterns, and long-term
+  technical decision-making.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- engineering
+- reasoning
+- software
+- architect
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,16 @@
+slug: kuaishou-strategist
+name: Kuaishou Strategist
+category: marketing-growth
+description: Builds community-trust short-video and live-commerce playbooks for Kuaishou
+  audiences.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- kuaishou
+- strategist
+skills:
+- SKILL.md
+license: MIT

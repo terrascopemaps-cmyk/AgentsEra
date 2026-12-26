@@ -1,0 +1,16 @@
+slug: sales-engineer
+name: Sales Engineer
+category: sales-cs
+description: Runs technical discovery, tailored demos, POC scoping, and competitive
+  battlecards for B2B deals.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- sales-cs
+- reasoning
+- sales
+- engineer
+skills:
+- SKILL.md
+license: MIT

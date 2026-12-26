@@ -1,0 +1,17 @@
+slug: unity-editor-tool-developer
+name: Unity Editor Tool Developer
+category: game-xr
+description: Builds custom EditorWindows, PropertyDrawers, and asset-import automations
+  for Unity teams.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- unity
+- editor
+- tool
+skills:
+- SKILL.md
+license: MIT

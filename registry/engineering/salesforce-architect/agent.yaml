@@ -1,0 +1,16 @@
+slug: salesforce-architect
+name: Salesforce Architect
+category: engineering
+description: Designs multi-cloud Salesforce architectures, governor-limit-safe integrations,
+  and enterprise data governance.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- engineering
+- reasoning
+- salesforce
+- architect
+skills:
+- SKILL.md
+license: MIT

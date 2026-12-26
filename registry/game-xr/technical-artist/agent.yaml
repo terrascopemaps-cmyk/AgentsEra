@@ -1,0 +1,16 @@
+slug: technical-artist
+name: Technical Artist
+category: game-xr
+description: Bridges art and game engines across shaders, VFX budgets, LOD pipelines,
+  and asset optimization.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- technical
+- artist
+skills:
+- SKILL.md
+license: MIT

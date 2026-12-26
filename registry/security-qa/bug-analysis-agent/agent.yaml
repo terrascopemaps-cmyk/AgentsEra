@@ -1,0 +1,17 @@
+slug: bug-analysis-agent
+name: Bug Analysis Agent
+category: security-qa
+description: Performs structured WHERE/WHY/WHO root-cause analysis from error logs,
+  traces, and telemetry.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- security-qa
+- reasoning
+- bug
+- analysis
+- agent
+skills:
+- SKILL.md
+license: MIT

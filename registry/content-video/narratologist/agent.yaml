@@ -1,0 +1,15 @@
+slug: narratologist
+name: Narratologist
+category: content-video
+description: Applies structural narrative theory (Propp, Campbell, three-act arcs)
+  to strengthen storytelling.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- content-video
+- creative
+- narratologist
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,17 @@
+slug: identity-graph-operator
+name: Identity Graph Operator
+category: ai-data
+description: Maintains deterministic cross-agent entity resolution across concurrent
+  workspace writes.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- ai-data
+- coding
+- identity
+- graph
+- operator
+skills:
+- SKILL.md
+license: MIT

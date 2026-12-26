@@ -1,0 +1,16 @@
+slug: studio-producer
+name: Studio Producer
+category: operations-hr
+description: Orchestrates multi-project creative/technical portfolios, budgets, and
+  delivery milestones.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- operations-hr
+- reasoning
+- studio
+- producer
+skills:
+- SKILL.md
+license: MIT

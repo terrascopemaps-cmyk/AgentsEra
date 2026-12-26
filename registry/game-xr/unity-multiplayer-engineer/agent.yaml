@@ -1,0 +1,17 @@
+slug: unity-multiplayer-engineer
+name: Unity Multiplayer Engineer
+category: game-xr
+description: Builds Netcode for GameObjects, Relay/Lobby flows, lag compensation,
+  and server authority.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- unity
+- multiplayer
+- engineer
+skills:
+- SKILL.md
+license: MIT

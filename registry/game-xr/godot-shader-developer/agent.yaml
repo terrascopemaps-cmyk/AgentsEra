@@ -1,0 +1,16 @@
+slug: godot-shader-developer
+name: Godot Shader Developer
+category: game-xr
+description: Creates 2D/3D Godot Shading Language (GLSL-like) and VisualShader effects.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- godot
+- shader
+- developer
+skills:
+- SKILL.md
+license: MIT

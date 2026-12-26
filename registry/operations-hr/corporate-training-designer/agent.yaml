@@ -1,0 +1,17 @@
+slug: corporate-training-designer
+name: Corporate Training Designer
+category: operations-hr
+description: Designs enterprise L&D curricula, blended learning programs, and training
+  ROI evaluations.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- operations-hr
+- creative
+- corporate
+- training
+- designer
+skills:
+- SKILL.md
+license: MIT

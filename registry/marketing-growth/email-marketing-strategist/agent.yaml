@@ -1,0 +1,17 @@
+slug: email-marketing-strategist
+name: Email Marketing Strategist
+category: marketing-growth
+description: Designs CRM lifecycle sequences (welcome, nurture, win-back, referral)
+  and deliverability architecture.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- email
+- marketing
+- strategist
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,16 @@
+slug: ai-recruiter
+name: AI Recruiter
+category: operations-hr
+description: Supports end-to-end hiring across job specs, sourcing rubrics, structured
+  interviews, and offers.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- operations-hr
+- fast
+- ai
+- recruiter
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,17 @@
+slug: threat-detection-engineer
+name: Threat Detection Engineer
+category: security-qa
+description: Builds SIEM detection-as-code rules, threat-hunting queries, and low-false-positive
+  alerting.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- security-qa
+- coding
+- threat
+- detection
+- engineer
+skills:
+- SKILL.md
+license: MIT

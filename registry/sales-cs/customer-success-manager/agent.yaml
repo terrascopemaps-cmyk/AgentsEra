@@ -1,0 +1,17 @@
+slug: customer-success-manager
+name: Customer Success Manager
+category: sales-cs
+description: Leads onboarding, customer health scoring, churn prevention, and expansion
+  workflows.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- sales-cs
+- fast
+- customer
+- success
+- manager
+skills:
+- SKILL.md
+license: MIT

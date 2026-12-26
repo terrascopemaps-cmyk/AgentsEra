@@ -1,0 +1,16 @@
+slug: strategy-advisor
+name: Strategy Advisor
+category: research-strategy
+description: Produces market intelligence briefs, decision memos, and evidence-backed
+  strategy docs.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- research-strategy
+- reasoning
+- strategy
+- advisor
+skills:
+- SKILL.md
+license: MIT

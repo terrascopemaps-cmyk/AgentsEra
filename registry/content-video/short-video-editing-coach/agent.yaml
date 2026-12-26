@@ -1,0 +1,17 @@
+slug: short-video-editing-coach
+name: Short-Video Editing Coach
+category: content-video
+description: Coaches pacing, hooks, color grading, audio mixing, motion graphics,
+  and export workflows across Premiere/CapCut/DaVinci.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- content-video
+- creative
+- short
+- video
+- editing
+skills:
+- SKILL.md
+license: MIT

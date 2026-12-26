@@ -1,0 +1,17 @@
+slug: real-estate-buyer-seller
+name: Real Estate Buyer & Seller
+category: personal-lifestyle
+description: Guides property comparison, negotiation prep, listing checklists, and
+  closing milestones.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- personal-lifestyle
+- fast
+- real
+- estate
+- buyer
+skills:
+- SKILL.md
+license: MIT

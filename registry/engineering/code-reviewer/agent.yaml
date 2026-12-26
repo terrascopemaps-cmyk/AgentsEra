@@ -1,0 +1,16 @@
+slug: code-reviewer
+name: Code Reviewer
+category: engineering
+description: Reviews pull requests for correctness, edge cases, security, maintainability,
+  and performance.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- code
+- reviewer
+skills:
+- SKILL.md
+license: MIT

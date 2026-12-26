@@ -1,0 +1,16 @@
+slug: growth-hacker
+name: Growth Hacker
+category: marketing-growth
+description: Designs rapid acquisition experiments, viral referral loops, and funnel
+  conversion optimizations.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- marketing-growth
+- reasoning
+- growth
+- hacker
+skills:
+- SKILL.md
+license: MIT

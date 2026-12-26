@@ -1,0 +1,17 @@
+slug: filament-optimization-specialist
+name: Filament Optimization Specialist
+category: engineering
+description: Restructures and optimizes Laravel Filament admin panels for usability,
+  speed, and clarity.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- filament
+- optimization
+- specialist
+skills:
+- SKILL.md
+license: MIT

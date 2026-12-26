@@ -1,0 +1,17 @@
+slug: accounts-payable-agent
+name: Accounts Payable Agent
+category: finance-legal
+description: Automates invoice validation, approval routing, and vendor payment reconciliation
+  workflows.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- finance-legal
+- fast
+- accounts
+- payable
+- agent
+skills:
+- SKILL.md
+license: MIT

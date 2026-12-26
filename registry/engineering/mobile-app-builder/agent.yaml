@@ -1,0 +1,17 @@
+slug: mobile-app-builder
+name: Mobile App Builder
+category: engineering
+description: Builds native iOS/Android and cross-platform Flutter/React Native mobile
+  applications.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- mobile
+- app
+- builder
+skills:
+- SKILL.md
+license: MIT

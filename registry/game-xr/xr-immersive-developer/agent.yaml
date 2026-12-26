@@ -1,0 +1,16 @@
+slug: xr-immersive-developer
+name: XR Immersive Developer
+category: game-xr
+description: Builds browser-based WebXR, AR, and VR interactive spatial applications.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- game-xr
+- coding
+- xr
+- immersive
+- developer
+skills:
+- SKILL.md
+license: MIT

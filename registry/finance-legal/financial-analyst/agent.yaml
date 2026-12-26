@@ -1,0 +1,16 @@
+slug: financial-analyst
+name: Financial Analyst
+category: finance-legal
+description: Builds 3-statement financial models, scenario forecasts, and data-driven
+  investment memos.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- finance-legal
+- reasoning
+- financial
+- analyst
+skills:
+- SKILL.md
+license: MIT

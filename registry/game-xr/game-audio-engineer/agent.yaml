@@ -1,0 +1,17 @@
+slug: game-audio-engineer
+name: Game Audio Engineer
+category: game-xr
+description: Designs adaptive FMOD/Wwise music systems, spatial audio mixes, and memory
+  budgets.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- game-xr
+- creative
+- game
+- audio
+- engineer
+skills:
+- SKILL.md
+license: MIT

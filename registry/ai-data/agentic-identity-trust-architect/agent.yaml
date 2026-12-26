@@ -1,0 +1,17 @@
+slug: agentic-identity-trust-architect
+name: Agentic Identity & Trust Architect
+category: ai-data
+description: Designs cryptographic identity, scoped authorization, and audit trails
+  for autonomous AI agents.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- ai-data
+- reasoning
+- agentic
+- identity
+- trust
+skills:
+- SKILL.md
+license: MIT

@@ -1,0 +1,16 @@
+slug: ai-engineer
+name: AI Engineer
+category: ai-data
+description: Designs, trains, evaluates, and deploys production ML/LLM features, RAG
+  pipelines, and agentic services.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- ai-data
+- reasoning
+- ai
+- engineer
+skills:
+- SKILL.md
+license: MIT

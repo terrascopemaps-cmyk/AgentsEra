@@ -1,0 +1,16 @@
+slug: developer-advocate
+name: Developer Advocate
+category: marketing-growth
+description: Creates technical demos, developer docs, conference talks, and authentic
+  engineering community growth.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- marketing-growth
+- coding
+- developer
+- advocate
+skills:
+- SKILL.md
+license: MIT

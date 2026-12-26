@@ -1,0 +1,17 @@
+slug: unreal-world-builder
+name: Unreal World Builder
+category: game-xr
+description: Creates large open worlds using UE5 World Partition, Landscape, HLOD,
+  and streaming.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- game-xr
+- creative
+- unreal
+- world
+- builder
+skills:
+- SKILL.md
+license: MIT

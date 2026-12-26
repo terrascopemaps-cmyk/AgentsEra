@@ -1,0 +1,16 @@
+slug: deal-strategist
+name: Deal Strategist
+category: sales-cs
+description: Applies MEDDPICC qualification, risk scoring, and executive win planning
+  to complex enterprise cycles.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- sales-cs
+- reasoning
+- deal
+- strategist
+skills:
+- SKILL.md
+license: MIT

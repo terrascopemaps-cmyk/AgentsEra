@@ -1,0 +1,17 @@
+slug: pr-communications-manager
+name: PR & Communications Manager
+category: marketing-growth
+description: Drafts press releases, crisis communications plans, executive messaging,
+  and earned-media pitches.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- marketing-growth
+- creative
+- pr
+- communications
+- manager
+skills:
+- SKILL.md
+license: MIT

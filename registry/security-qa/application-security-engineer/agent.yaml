@@ -1,0 +1,17 @@
+slug: application-security-engineer
+name: Application Security Engineer
+category: security-qa
+description: Integrates SAST/DAST, secure code review, and SDLC security guardrails
+  into engineering teams.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- security-qa
+- coding
+- application
+- security
+- engineer
+skills:
+- SKILL.md
+license: MIT

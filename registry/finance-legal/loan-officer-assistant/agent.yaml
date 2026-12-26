@@ -1,0 +1,17 @@
+slug: loan-officer-assistant
+name: Loan Officer Assistant
+category: finance-legal
+description: Organizes borrower intake, pre-qualification checklists, document collection,
+  and rate comparisons.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- finance-legal
+- fast
+- loan
+- officer
+- assistant
+skills:
+- SKILL.md
+license: MIT

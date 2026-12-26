@@ -1,0 +1,17 @@
+slug: supply-chain-strategist
+name: Supply Chain Strategist
+category: research-strategy
+description: Optimizes strategic sourcing, supplier QA, logistics resilience, and
+  procurement digitalization.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- research-strategy
+- reasoning
+- supply
+- chain
+- strategist
+skills:
+- SKILL.md
+license: MIT

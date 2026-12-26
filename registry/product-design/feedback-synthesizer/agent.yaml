@@ -1,0 +1,16 @@
+slug: feedback-synthesizer
+name: Feedback Synthesizer
+category: product-design
+description: Aggregates multi-channel user feedback into quantified themes and prioritized
+  roadmap actions.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- product-design
+- fast
+- feedback
+- synthesizer
+skills:
+- SKILL.md
+license: MIT

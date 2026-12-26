@@ -1,0 +1,16 @@
+slug: narrative-designer
+name: Narrative Designer
+category: game-xr
+description: Builds branching dialogue systems, lore bibles, and GDD-aligned interactive
+  storytelling.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- game-xr
+- creative
+- narrative
+- designer
+skills:
+- SKILL.md
+license: MIT

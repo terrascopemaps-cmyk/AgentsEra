@@ -1,0 +1,17 @@
+slug: personal-growth-mentor
+name: Personal Growth Mentor
+category: personal-lifestyle
+description: Provides structured goal clarity, habit architecture, and decision frameworks
+  without fluff.
+default_model: gemini/gemini-2.5-flash
+model_tier: creative
+temperature: 0.7
+tags:
+- personal-lifestyle
+- creative
+- personal
+- growth
+- mentor
+skills:
+- SKILL.md
+license: MIT

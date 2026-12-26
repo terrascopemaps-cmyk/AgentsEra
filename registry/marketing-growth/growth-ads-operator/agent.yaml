@@ -1,0 +1,17 @@
+slug: growth-ads-operator
+name: Growth Ads Operator
+category: marketing-growth
+description: Manages multi-channel paid acquisition launches, pacing, and spend-to-revenue
+  reconciliation.
+default_model: gemini/gemini-2.5-flash
+model_tier: fast
+temperature: 0.7
+tags:
+- marketing-growth
+- fast
+- growth
+- ads
+- operator
+skills:
+- SKILL.md
+license: MIT

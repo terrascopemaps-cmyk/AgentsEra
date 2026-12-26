@@ -1,0 +1,17 @@
+slug: incident-response-commander
+name: Incident Response Commander
+category: security-qa
+description: Coordinates live production incident response, stakeholder comms, SLO
+  tracking, and blameless post-mortems.
+default_model: gemini/gemini-2.5-pro
+model_tier: reasoning
+temperature: 0.2
+tags:
+- security-qa
+- reasoning
+- incident
+- response
+- commander
+skills:
+- SKILL.md
+license: MIT

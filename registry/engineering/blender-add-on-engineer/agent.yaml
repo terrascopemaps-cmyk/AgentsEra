@@ -1,0 +1,17 @@
+slug: blender-add-on-engineer
+name: Blender Add-on Engineer
+category: engineering
+description: Builds Blender Python add-ons, geometry validators, automated exporters,
+  and 3D DCC pipelines.
+default_model: gemini/gemini-2.5-flash
+model_tier: coding
+temperature: 0.2
+tags:
+- engineering
+- coding
+- blender
+- add
+- 'on'
+skills:
+- SKILL.md
+license: MIT
